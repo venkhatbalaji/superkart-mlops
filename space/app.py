@@ -29,6 +29,7 @@ if not MODEL_REPO:
 
 @st.cache_resource
 def load_model():
+    # Cache the model so repeated predictions are fast.
     try:
         model_path = hf_hub_download(repo_id=MODEL_REPO, filename="model.joblib")
         return joblib.load(model_path)
@@ -39,12 +40,13 @@ def load_model():
 
 model = load_model()
 
-st.title("🛒 SuperKart Sales Forecast")
+st.title("SuperKart Sales Forecast")
 st.caption("Enter product + store details → get predicted total sales.")
 st.sidebar.header("Model Source (from configs.json)")
 st.sidebar.code(MODEL_REPO)
 
 with st.form("input_form"):
+    # Mirror training feature names for compatibility with the pipeline.
     product_weight = st.number_input(
         "Product_Weight", min_value=0.0, value=10.0, step=0.1
     )
@@ -90,6 +92,7 @@ with st.form("input_form"):
     submit = st.form_submit_button("Predict")
 
 if submit:
+    # Build a single-row dataframe to feed the pipeline.
     row = {
         "Product_Weight": product_weight,
         "Product_Sugar_Content": product_sugar,

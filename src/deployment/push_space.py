@@ -28,6 +28,7 @@ def main():
 
     api = HfApi(token=hf_token)
     
+    # Ensure the Space exists with Docker SDK enabled before upload.
     create_repo(
         repo_id=space_repo,
         repo_type="space",
@@ -35,6 +36,7 @@ def main():
         space_sdk="docker",
     )
 
+    # Push the Space folder contents in one commit.
     api.upload_folder(
         folder_path=str(space_dir),
         repo_id=space_repo,

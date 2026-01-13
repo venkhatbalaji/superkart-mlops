@@ -2,10 +2,11 @@
 FROM python:3.11-slim
 
 WORKDIR /app
-COPY space/requirements.txt requirements.txt
+COPY requirements.txt requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY space/app.py app.py
+COPY app.py app.py
+COPY configs.json configs.json
 
 ENV PORT=7860
 EXPOSE 7860
