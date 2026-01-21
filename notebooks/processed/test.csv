@@ -1,0 +1,1403 @@
+Product_Weight,Product_Sugar_Content,Product_Allocated_Area,Product_Type,Product_MRP,Store_Id,Store_Establishment_Year,Store_Size,Store_Location_City_Type,Store_Type
+8.74,Low Sugar,0.048,Dairy,136.24,OUT001,1987,High,Tier 2,Supermarket Type1
+15.09,No Sugar,0.098,Household,176.37,OUT001,1987,High,Tier 2,Supermarket Type1
+16.1,Low Sugar,0.027,Meat,156.81,OUT003,1999,Medium,Tier 1,Departmental Store
+15.93,Regular,0.073,Canned,117.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.71,Regular,0.038,Starchy Foods,152.32,OUT001,1987,High,Tier 2,Supermarket Type1
+12.94,No Sugar,0.065,Household,131.53,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.03,Low Sugar,0.089,Canned,148.1,OUT001,1987,High,Tier 2,Supermarket Type1
+11.26,No Sugar,0.047,Household,133.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.73,Low Sugar,0.177,Snack Foods,224.93,OUT002,1998,Small,Tier 3,Food Mart
+9.68,Regular,0.041,Meat,160.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.57,reg,0.044,Dairy,121.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.76,No Sugar,0.091,Health and Hygiene,132.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.58,Low Sugar,0.054,Frozen Foods,139.7,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.62,Low Sugar,0.055,Meat,149.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.77,Low Sugar,0.131,Dairy,180.91,OUT001,1987,High,Tier 2,Supermarket Type1
+13.52,No Sugar,0.092,Household,190.15,OUT001,1987,High,Tier 2,Supermarket Type1
+12.13,Regular,0.033,Soft Drinks,140.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.38,Low Sugar,0.025,Fruits and Vegetables,136.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.15,Low Sugar,0.065,Fruits and Vegetables,99.78,OUT002,1998,Small,Tier 3,Food Mart
+14.12,Regular,0.039,Meat,174.02,OUT003,1999,Medium,Tier 1,Departmental Store
+15.66,Low Sugar,0.085,Canned,182.96,OUT001,1987,High,Tier 2,Supermarket Type1
+13.19,Low Sugar,0.047,Dairy,113.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.04,Low Sugar,0.022,Snack Foods,147.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.05,Low Sugar,0.033,Snack Foods,136.87,OUT001,1987,High,Tier 2,Supermarket Type1
+12.83,Regular,0.021,Snack Foods,127.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.61,Regular,0.042,Baking Goods,80.09,OUT002,1998,Small,Tier 3,Food Mart
+14.61,Low Sugar,0.093,Starchy Foods,147.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.47,Low Sugar,0.038,Baking Goods,177.93,OUT003,1999,Medium,Tier 1,Departmental Store
+9.67,No Sugar,0.113,Health and Hygiene,95.77,OUT002,1998,Small,Tier 3,Food Mart
+13.76,Low Sugar,0.026,Fruits and Vegetables,156.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.12,No Sugar,0.036,Others,149.56,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.43,Low Sugar,0.004,Fruits and Vegetables,163.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.25,No Sugar,0.14,Health and Hygiene,180.9,OUT003,1999,Medium,Tier 1,Departmental Store
+14.12,No Sugar,0.069,Health and Hygiene,182.13,OUT001,1987,High,Tier 2,Supermarket Type1
+10.9,Low Sugar,0.048,Soft Drinks,140.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.9,Low Sugar,0.122,Meat,243.98,OUT003,1999,Medium,Tier 1,Departmental Store
+13.7,Low Sugar,0.07,Snack Foods,183.45,OUT003,1999,Medium,Tier 1,Departmental Store
+13.98,No Sugar,0.025,Household,143.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.08,Regular,0.115,Fruits and Vegetables,105.97,OUT001,1987,High,Tier 2,Supermarket Type1
+15.02,Regular,0.039,Frozen Foods,152.06,OUT001,1987,High,Tier 2,Supermarket Type1
+9.22,Regular,0.038,Frozen Foods,143.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.41,Regular,0.065,Dairy,181.36,OUT001,1987,High,Tier 2,Supermarket Type1
+13.15,No Sugar,0.113,Health and Hygiene,141.61,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.35,No Sugar,0.039,Household,166.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.57,Low Sugar,0.085,Baking Goods,156.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.85,Low Sugar,0.086,Frozen Foods,189.55,OUT003,1999,Medium,Tier 1,Departmental Store
+14.34,No Sugar,0.047,Household,199.55,OUT001,1987,High,Tier 2,Supermarket Type1
+12.35,Low Sugar,0.094,Dairy,182.43,OUT001,1987,High,Tier 2,Supermarket Type1
+14.17,Low Sugar,0.082,Frozen Foods,161.55,OUT002,1998,Small,Tier 3,Food Mart
+11.75,Low Sugar,0.03,Starchy Foods,161.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.35,Low Sugar,0.054,Soft Drinks,161.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.83,Low Sugar,0.228,Meat,126.53,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.57,Low Sugar,0.058,Meat,133.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.28,Regular,0.041,Frozen Foods,86.66,OUT002,1998,Small,Tier 3,Food Mart
+17.12,No Sugar,0.13,Health and Hygiene,166.63,OUT003,1999,Medium,Tier 1,Departmental Store
+11.12,Low Sugar,0.069,Frozen Foods,121.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.59,Regular,0.099,Canned,176.12,OUT003,1999,Medium,Tier 1,Departmental Store
+12.52,Low Sugar,0.024,Baking Goods,160.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.5,Low Sugar,0.031,Snack Foods,99.99,OUT002,1998,Small,Tier 3,Food Mart
+12.59,Regular,0.067,Fruits and Vegetables,153.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.41,Regular,0.029,Fruits and Vegetables,159.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.73,Regular,0.048,Soft Drinks,122.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.24,Low Sugar,0.042,Dairy,157.75,OUT003,1999,Medium,Tier 1,Departmental Store
+15.81,Low Sugar,0.089,Snack Foods,169.42,OUT001,1987,High,Tier 2,Supermarket Type1
+11.43,Low Sugar,0.01,Baking Goods,154.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.62,Low Sugar,0.061,Snack Foods,97.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.52,Low Sugar,0.026,Dairy,198.73,OUT001,1987,High,Tier 2,Supermarket Type1
+16.52,Regular,0.121,Snack Foods,111.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,Regular,0.088,Soft Drinks,116.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.38,Low Sugar,0.061,Canned,150.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.76,Low Sugar,0.177,Dairy,156.14,OUT001,1987,High,Tier 2,Supermarket Type1
+10.7,Low Sugar,0.068,Snack Foods,169.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.5,No Sugar,0.02,Others,129.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.91,Low Sugar,0.092,Frozen Foods,171.64,OUT001,1987,High,Tier 2,Supermarket Type1
+10.46,Low Sugar,0.026,Baking Goods,127.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.63,reg,0.147,Frozen Foods,190.71,OUT003,1999,Medium,Tier 1,Departmental Store
+14.24,Low Sugar,0.135,Frozen Foods,101.53,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.82,Low Sugar,0.086,Snack Foods,95.63,OUT002,1998,Small,Tier 3,Food Mart
+13.73,Low Sugar,0.036,Fruits and Vegetables,176.0,OUT003,1999,Medium,Tier 1,Departmental Store
+12.88,Regular,0.037,Baking Goods,152.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.62,Low Sugar,0.016,Frozen Foods,110.99,OUT002,1998,Small,Tier 3,Food Mart
+14.38,reg,0.035,Breakfast,174.47,OUT003,1999,Medium,Tier 1,Departmental Store
+14.62,Regular,0.086,Hard Drinks,153.14,OUT001,1987,High,Tier 2,Supermarket Type1
+10.07,Regular,0.006,Meat,104.49,OUT002,1998,Small,Tier 3,Food Mart
+12.22,Low Sugar,0.029,Fruits and Vegetables,165.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.86,Low Sugar,0.012,Soft Drinks,184.22,OUT001,1987,High,Tier 2,Supermarket Type1
+11.19,Regular,0.079,Fruits and Vegetables,89.77,OUT002,1998,Small,Tier 3,Food Mart
+10.72,Low Sugar,0.05,Snack Foods,119.37,OUT001,1987,High,Tier 2,Supermarket Type1
+11.68,Regular,0.044,Baking Goods,141.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.81,No Sugar,0.079,Health and Hygiene,175.24,OUT001,1987,High,Tier 2,Supermarket Type1
+11.73,Low Sugar,0.144,Canned,164.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.09,Low Sugar,0.025,Dairy,200.89,OUT003,1999,Medium,Tier 1,Departmental Store
+14.46,Regular,0.058,Fruits and Vegetables,181.06,OUT001,1987,High,Tier 2,Supermarket Type1
+11.94,Low Sugar,0.104,Canned,158.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.01,Low Sugar,0.107,Canned,157.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.71,Low Sugar,0.029,Canned,145.61,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.23,Low Sugar,0.037,Fruits and Vegetables,151.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.59,No Sugar,0.062,Household,155.01,OUT001,1987,High,Tier 2,Supermarket Type1
+9.21,Low Sugar,0.085,Baking Goods,131.19,OUT001,1987,High,Tier 2,Supermarket Type1
+6.99,Regular,0.023,Fruits and Vegetables,90.88,OUT002,1998,Small,Tier 3,Food Mart
+9.74,Regular,0.065,Canned,183.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.12,Low Sugar,0.055,Snack Foods,101.18,OUT001,1987,High,Tier 2,Supermarket Type1
+12.11,Regular,0.126,Snack Foods,144.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.44,Regular,0.112,Fruits and Vegetables,153.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.06,Regular,0.053,Snack Foods,138.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.91,Low Sugar,0.059,Meat,192.83,OUT003,1999,Medium,Tier 1,Departmental Store
+15.93,Low Sugar,0.035,Fruits and Vegetables,176.84,OUT001,1987,High,Tier 2,Supermarket Type1
+13.2,Low Sugar,0.124,Fruits and Vegetables,159.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.33,Low Sugar,0.089,Snack Foods,146.79,OUT003,1999,Medium,Tier 1,Departmental Store
+12.93,Low Sugar,0.029,Baking Goods,150.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.61,Low Sugar,0.026,Breads,141.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.03,Low Sugar,0.047,Starchy Foods,116.24,OUT003,1999,Medium,Tier 1,Departmental Store
+14.91,Regular,0.038,Snack Foods,149.75,OUT001,1987,High,Tier 2,Supermarket Type1
+13.13,Low Sugar,0.01,Canned,152.0,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.81,Low Sugar,0.089,Soft Drinks,82.99,OUT002,1998,Small,Tier 3,Food Mart
+10.27,Regular,0.105,Soft Drinks,123.79,OUT002,1998,Small,Tier 3,Food Mart
+15.32,Low Sugar,0.183,Baking Goods,196.69,OUT003,1999,Medium,Tier 1,Departmental Store
+13.1,Low Sugar,0.049,Snack Foods,170.78,OUT001,1987,High,Tier 2,Supermarket Type1
+13.71,Regular,0.073,Fruits and Vegetables,151.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.06,Regular,0.025,Baking Goods,169.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.64,Regular,0.094,Canned,194.6,OUT003,1999,Medium,Tier 1,Departmental Store
+12.4,Low Sugar,0.043,Breads,117.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.39,Low Sugar,0.188,Snack Foods,140.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.3,Low Sugar,0.054,Breads,157.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.88,Low Sugar,0.078,Soft Drinks,158.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.69,Regular,0.128,Baking Goods,177.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.59,Regular,0.009,Hard Drinks,136.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.52,Low Sugar,0.044,Fruits and Vegetables,175.31,OUT003,1999,Medium,Tier 1,Departmental Store
+11.12,Low Sugar,0.074,Baking Goods,129.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.19,Low Sugar,0.069,Dairy,117.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.5,Low Sugar,0.091,Snack Foods,182.58,OUT003,1999,Medium,Tier 1,Departmental Store
+9.76,Low Sugar,0.07,Snack Foods,153.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.59,Regular,0.061,Meat,118.84,OUT002,1998,Small,Tier 3,Food Mart
+7.38,Regular,0.018,Soft Drinks,61.0,OUT002,1998,Small,Tier 3,Food Mart
+12.17,Low Sugar,0.158,Snack Foods,112.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.26,Low Sugar,0.191,Fruits and Vegetables,122.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.85,Regular,0.039,Breakfast,142.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+18.18,Regular,0.025,Meat,145.56,OUT003,1999,Medium,Tier 1,Departmental Store
+14.63,Low Sugar,0.035,Snack Foods,179.0,OUT001,1987,High,Tier 2,Supermarket Type1
+12.18,Low Sugar,0.097,Breads,137.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.15,Regular,0.025,Snack Foods,196.25,OUT001,1987,High,Tier 2,Supermarket Type1
+12.13,Low Sugar,0.023,Dairy,159.75,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.27,Low Sugar,0.03,Breakfast,162.6,OUT001,1987,High,Tier 2,Supermarket Type1
+8.71,Low Sugar,0.048,Fruits and Vegetables,112.89,OUT002,1998,Small,Tier 3,Food Mart
+11.3,No Sugar,0.059,Household,105.62,OUT001,1987,High,Tier 2,Supermarket Type1
+9.2,Low Sugar,0.164,Frozen Foods,214.95,OUT001,1987,High,Tier 2,Supermarket Type1
+14.83,Low Sugar,0.157,Snack Foods,189.19,OUT001,1987,High,Tier 2,Supermarket Type1
+13.13,Low Sugar,0.027,Snack Foods,110.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.71,Regular,0.066,Canned,118.97,OUT001,1987,High,Tier 2,Supermarket Type1
+9.71,Low Sugar,0.012,Baking Goods,150.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.63,Low Sugar,0.043,Meat,141.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.66,Low Sugar,0.017,Frozen Foods,124.61,OUT001,1987,High,Tier 2,Supermarket Type1
+9.2,No Sugar,0.05,Others,96.71,OUT002,1998,Small,Tier 3,Food Mart
+11.36,Regular,0.057,Meat,120.57,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.91,Low Sugar,0.1,Meat,166.86,OUT003,1999,Medium,Tier 1,Departmental Store
+11.43,Low Sugar,0.228,Fruits and Vegetables,137.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.11,Low Sugar,0.138,Baking Goods,152.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.01,No Sugar,0.017,Others,91.72,OUT002,1998,Small,Tier 3,Food Mart
+13.71,No Sugar,0.104,Health and Hygiene,172.2,OUT003,1999,Medium,Tier 1,Departmental Store
+11.99,Regular,0.162,Meat,133.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.88,Low Sugar,0.174,Soft Drinks,134.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.21,Regular,0.007,Snack Foods,107.6,OUT001,1987,High,Tier 2,Supermarket Type1
+15.79,Regular,0.082,Starchy Foods,192.06,OUT003,1999,Medium,Tier 1,Departmental Store
+11.96,Regular,0.21,Snack Foods,189.37,OUT001,1987,High,Tier 2,Supermarket Type1
+11.13,Regular,0.117,Snack Foods,131.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.23,Low Sugar,0.081,Fruits and Vegetables,138.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.96,Low Sugar,0.017,Starchy Foods,134.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,No Sugar,0.053,Health and Hygiene,164.32,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.25,Low Sugar,0.184,Canned,168.65,OUT001,1987,High,Tier 2,Supermarket Type1
+12.64,reg,0.009,Soft Drinks,140.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.04,Regular,0.142,Fruits and Vegetables,144.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.57,Regular,0.064,Snack Foods,81.53,OUT002,1998,Small,Tier 3,Food Mart
+9.79,Low Sugar,0.141,Snack Foods,71.57,OUT002,1998,Small,Tier 3,Food Mart
+14.83,Low Sugar,0.071,Frozen Foods,167.45,OUT003,1999,Medium,Tier 1,Departmental Store
+10.66,Regular,0.025,Snack Foods,130.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.25,No Sugar,0.04,Household,137.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.12,Low Sugar,0.017,Soft Drinks,153.09,OUT002,1998,Small,Tier 3,Food Mart
+12.35,Regular,0.038,Canned,124.56,OUT003,1999,Medium,Tier 1,Departmental Store
+11.44,Low Sugar,0.096,Canned,118.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.92,Low Sugar,0.057,Snack Foods,185.58,OUT001,1987,High,Tier 2,Supermarket Type1
+12.09,Low Sugar,0.108,Breakfast,146.57,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.12,Low Sugar,0.061,Fruits and Vegetables,195.77,OUT001,1987,High,Tier 2,Supermarket Type1
+15.46,Regular,0.004,Fruits and Vegetables,150.48,OUT001,1987,High,Tier 2,Supermarket Type1
+10.46,Low Sugar,0.137,Baking Goods,117.84,OUT001,1987,High,Tier 2,Supermarket Type1
+8.49,Regular,0.052,Baking Goods,108.7,OUT002,1998,Small,Tier 3,Food Mart
+15.69,No Sugar,0.04,Health and Hygiene,147.62,OUT001,1987,High,Tier 2,Supermarket Type1
+11.54,Low Sugar,0.08,Snack Foods,137.17,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.42,No Sugar,0.14,Household,137.81,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.25,Regular,0.133,Fruits and Vegetables,129.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.76,Regular,0.018,Snack Foods,154.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.32,Low Sugar,0.033,Fruits and Vegetables,166.49,OUT003,1999,Medium,Tier 1,Departmental Store
+8.09,Low Sugar,0.034,Snack Foods,107.18,OUT002,1998,Small,Tier 3,Food Mart
+8.55,Regular,0.123,Snack Foods,90.0,OUT002,1998,Small,Tier 3,Food Mart
+12.95,No Sugar,0.052,Health and Hygiene,156.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.35,Low Sugar,0.067,Fruits and Vegetables,108.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.44,Low Sugar,0.063,Baking Goods,150.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.88,Regular,0.035,Fruits and Vegetables,124.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.98,Low Sugar,0.017,Meat,156.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.18,Low Sugar,0.104,Snack Foods,108.67,OUT002,1998,Small,Tier 3,Food Mart
+7.08,Low Sugar,0.066,Snack Foods,136.87,OUT002,1998,Small,Tier 3,Food Mart
+13.27,Regular,0.042,Baking Goods,153.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.08,Low Sugar,0.06,Canned,190.71,OUT003,1999,Medium,Tier 1,Departmental Store
+14.28,Low Sugar,0.039,Soft Drinks,157.16,OUT001,1987,High,Tier 2,Supermarket Type1
+12.44,Low Sugar,0.041,Dairy,175.32,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.84,Regular,0.034,Breakfast,77.26,OUT002,1998,Small,Tier 3,Food Mart
+10.11,Regular,0.094,Meat,135.27,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.01,Low Sugar,0.084,Dairy,136.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.89,Low Sugar,0.026,Hard Drinks,152.4,OUT002,1998,Small,Tier 3,Food Mart
+9.55,Low Sugar,0.108,Canned,92.17,OUT002,1998,Small,Tier 3,Food Mart
+12.38,Low Sugar,0.087,Fruits and Vegetables,155.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.4,No Sugar,0.117,Household,143.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.86,Low Sugar,0.03,Dairy,140.61,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.03,No Sugar,0.039,Health and Hygiene,168.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.42,No Sugar,0.044,Health and Hygiene,180.1,OUT001,1987,High,Tier 2,Supermarket Type1
+12.28,Low Sugar,0.083,Dairy,194.11,OUT003,1999,Medium,Tier 1,Departmental Store
+11.41,Regular,0.096,Dairy,150.57,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.62,Regular,0.123,Hard Drinks,94.13,OUT002,1998,Small,Tier 3,Food Mart
+10.96,Low Sugar,0.029,Meat,137.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.72,Low Sugar,0.01,Meat,116.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.1,Low Sugar,0.007,Dairy,176.31,OUT001,1987,High,Tier 2,Supermarket Type1
+10.09,Low Sugar,0.012,Baking Goods,105.52,OUT002,1998,Small,Tier 3,Food Mart
+14.43,Regular,0.079,Baking Goods,161.34,OUT001,1987,High,Tier 2,Supermarket Type1
+11.96,Regular,0.024,Baking Goods,137.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.95,Low Sugar,0.022,Fruits and Vegetables,226.26,OUT001,1987,High,Tier 2,Supermarket Type1
+12.59,No Sugar,0.02,Others,146.65,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.2,Low Sugar,0.061,Snack Foods,190.59,OUT001,1987,High,Tier 2,Supermarket Type1
+13.04,Low Sugar,0.019,Dairy,107.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.21,Regular,0.019,Dairy,176.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+18.27,Regular,0.016,Seafood,175.18,OUT003,1999,Medium,Tier 1,Departmental Store
+11.01,Regular,0.117,Frozen Foods,114.6,OUT001,1987,High,Tier 2,Supermarket Type1
+14.37,Regular,0.039,Fruits and Vegetables,197.79,OUT001,1987,High,Tier 2,Supermarket Type1
+11.89,Low Sugar,0.089,Frozen Foods,161.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.63,Low Sugar,0.04,Snack Foods,152.7,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.41,Low Sugar,0.064,Meat,191.07,OUT003,1999,Medium,Tier 1,Departmental Store
+12.48,Low Sugar,0.034,Frozen Foods,144.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.04,reg,0.132,Canned,135.04,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.82,Regular,0.185,Frozen Foods,124.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+18.71,Low Sugar,0.026,Baking Goods,171.52,OUT003,1999,Medium,Tier 1,Departmental Store
+13.27,Regular,0.069,Seafood,194.1,OUT001,1987,High,Tier 2,Supermarket Type1
+11.14,No Sugar,0.011,Household,127.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.21,Regular,0.07,Fruits and Vegetables,135.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.21,Regular,0.041,Fruits and Vegetables,189.13,OUT003,1999,Medium,Tier 1,Departmental Store
+13.67,Regular,0.151,Snack Foods,168.3,OUT001,1987,High,Tier 2,Supermarket Type1
+11.38,Low Sugar,0.013,Seafood,128.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.13,Low Sugar,0.039,Canned,131.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.36,Low Sugar,0.103,Dairy,111.23,OUT001,1987,High,Tier 2,Supermarket Type1
+15.16,No Sugar,0.046,Household,145.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.18,Low Sugar,0.02,Snack Foods,142.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.85,Low Sugar,0.086,Baking Goods,148.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.27,Low Sugar,0.27,Snack Foods,120.26,OUT001,1987,High,Tier 2,Supermarket Type1
+8.18,Low Sugar,0.151,Soft Drinks,103.74,OUT002,1998,Small,Tier 3,Food Mart
+6.37,Low Sugar,0.085,Frozen Foods,64.71,OUT002,1998,Small,Tier 3,Food Mart
+14.36,Regular,0.077,Soft Drinks,107.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.14,Regular,0.048,Canned,150.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.43,reg,0.073,Snack Foods,135.37,OUT002,1998,Small,Tier 3,Food Mart
+13.77,Low Sugar,0.024,Fruits and Vegetables,153.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.14,Low Sugar,0.122,Seafood,162.93,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.55,Low Sugar,0.021,Fruits and Vegetables,144.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.67,No Sugar,0.026,Health and Hygiene,164.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.41,No Sugar,0.105,Household,206.79,OUT003,1999,Medium,Tier 1,Departmental Store
+12.74,Low Sugar,0.044,Dairy,126.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.62,Regular,0.113,Baking Goods,114.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.62,No Sugar,0.011,Health and Hygiene,174.75,OUT003,1999,Medium,Tier 1,Departmental Store
+8.76,Regular,0.024,Meat,139.86,OUT001,1987,High,Tier 2,Supermarket Type1
+11.27,Low Sugar,0.014,Baking Goods,146.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.71,Low Sugar,0.126,Frozen Foods,165.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.02,Regular,0.032,Fruits and Vegetables,104.6,OUT002,1998,Small,Tier 3,Food Mart
+14.65,Low Sugar,0.019,Snack Foods,202.02,OUT003,1999,Medium,Tier 1,Departmental Store
+11.02,Low Sugar,0.027,Fruits and Vegetables,156.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.45,Regular,0.06,Meat,155.79,OUT003,1999,Medium,Tier 1,Departmental Store
+12.93,Low Sugar,0.042,Dairy,152.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.44,Low Sugar,0.077,Snack Foods,161.24,OUT001,1987,High,Tier 2,Supermarket Type1
+12.28,Low Sugar,0.093,Snack Foods,100.94,OUT001,1987,High,Tier 2,Supermarket Type1
+11.17,No Sugar,0.044,Household,122.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.48,Low Sugar,0.074,Hard Drinks,101.99,OUT002,1998,Small,Tier 3,Food Mart
+15.88,Low Sugar,0.082,Canned,175.63,OUT001,1987,High,Tier 2,Supermarket Type1
+8.28,No Sugar,0.172,Household,116.59,OUT002,1998,Small,Tier 3,Food Mart
+16.11,Regular,0.102,Frozen Foods,169.5,OUT001,1987,High,Tier 2,Supermarket Type1
+14.7,Low Sugar,0.031,Baking Goods,141.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.64,No Sugar,0.03,Household,141.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.48,reg,0.076,Meat,101.66,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.75,Regular,0.079,Starchy Foods,114.59,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.39,Low Sugar,0.09,Breads,154.27,OUT003,1999,Medium,Tier 1,Departmental Store
+14.88,Low Sugar,0.038,Canned,96.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.47,Low Sugar,0.065,Breads,165.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.67,Low Sugar,0.077,Baking Goods,191.78,OUT003,1999,Medium,Tier 1,Departmental Store
+15.75,Regular,0.066,Fruits and Vegetables,126.59,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.3,Low Sugar,0.01,Fruits and Vegetables,122.52,OUT001,1987,High,Tier 2,Supermarket Type1
+10.79,Low Sugar,0.056,Fruits and Vegetables,113.32,OUT001,1987,High,Tier 2,Supermarket Type1
+14.95,Low Sugar,0.042,Frozen Foods,141.04,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.64,Low Sugar,0.093,Meat,128.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.34,Low Sugar,0.094,Baking Goods,147.74,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.66,Regular,0.082,Fruits and Vegetables,239.49,OUT003,1999,Medium,Tier 1,Departmental Store
+12.98,Low Sugar,0.021,Meat,124.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.99,No Sugar,0.016,Household,112.69,OUT002,1998,Small,Tier 3,Food Mart
+11.92,Low Sugar,0.028,Snack Foods,176.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.46,Low Sugar,0.084,Fruits and Vegetables,158.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.57,Low Sugar,0.09,Snack Foods,139.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.85,Regular,0.031,Snack Foods,185.48,OUT003,1999,Medium,Tier 1,Departmental Store
+10.11,Low Sugar,0.053,Hard Drinks,88.91,OUT002,1998,Small,Tier 3,Food Mart
+13.58,Low Sugar,0.09,Dairy,144.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.93,Regular,0.036,Frozen Foods,109.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.92,Low Sugar,0.057,Dairy,161.57,OUT003,1999,Medium,Tier 1,Departmental Store
+12.25,Low Sugar,0.105,Dairy,150.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.98,Low Sugar,0.011,Frozen Foods,241.12,OUT003,1999,Medium,Tier 1,Departmental Store
+8.98,No Sugar,0.026,Household,123.34,OUT002,1998,Small,Tier 3,Food Mart
+12.63,Regular,0.027,Meat,124.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.29,Low Sugar,0.113,Baking Goods,155.21,OUT003,1999,Medium,Tier 1,Departmental Store
+13.28,Low Sugar,0.084,Meat,148.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.38,Low Sugar,0.12,Soft Drinks,149.29,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.25,Low Sugar,0.046,Canned,192.27,OUT003,1999,Medium,Tier 1,Departmental Store
+6.95,Low Sugar,0.061,Snack Foods,78.82,OUT002,1998,Small,Tier 3,Food Mart
+15.67,Low Sugar,0.038,Canned,168.16,OUT001,1987,High,Tier 2,Supermarket Type1
+9.57,Low Sugar,0.079,Canned,121.06,OUT002,1998,Small,Tier 3,Food Mart
+13.23,No Sugar,0.089,Others,147.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.06,Regular,0.118,Fruits and Vegetables,132.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.53,Low Sugar,0.282,Fruits and Vegetables,154.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.34,No Sugar,0.045,Household,195.56,OUT001,1987,High,Tier 2,Supermarket Type1
+15.7,Regular,0.039,Meat,188.25,OUT003,1999,Medium,Tier 1,Departmental Store
+16.56,Regular,0.096,Fruits and Vegetables,185.24,OUT003,1999,Medium,Tier 1,Departmental Store
+13.46,Low Sugar,0.092,Dairy,193.75,OUT001,1987,High,Tier 2,Supermarket Type1
+12.15,Low Sugar,0.16,Canned,164.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.33,No Sugar,0.007,Health and Hygiene,175.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.56,Low Sugar,0.184,Frozen Foods,159.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.2,Low Sugar,0.125,Dairy,150.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.3,Regular,0.066,Canned,150.81,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.49,Regular,0.041,Fruits and Vegetables,81.78,OUT002,1998,Small,Tier 3,Food Mart
+13.97,Regular,0.117,Dairy,105.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.65,Low Sugar,0.027,Fruits and Vegetables,127.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.08,No Sugar,0.026,Health and Hygiene,193.38,OUT001,1987,High,Tier 2,Supermarket Type1
+10.78,Low Sugar,0.073,Canned,197.63,OUT001,1987,High,Tier 2,Supermarket Type1
+11.72,Low Sugar,0.184,Canned,129.51,OUT003,1999,Medium,Tier 1,Departmental Store
+12.59,Low Sugar,0.108,Meat,148.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.78,Regular,0.083,Snack Foods,160.61,OUT003,1999,Medium,Tier 1,Departmental Store
+9.85,Regular,0.018,Baking Goods,126.73,OUT001,1987,High,Tier 2,Supermarket Type1
+12.91,No Sugar,0.029,Household,153.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.36,Low Sugar,0.021,Baking Goods,139.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.89,No Sugar,0.091,Household,215.83,OUT003,1999,Medium,Tier 1,Departmental Store
+12.93,Regular,0.029,Snack Foods,130.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.14,Regular,0.077,Frozen Foods,127.87,OUT001,1987,High,Tier 2,Supermarket Type1
+12.95,No Sugar,0.046,Others,146.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.14,Regular,0.081,Canned,124.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.95,No Sugar,0.021,Health and Hygiene,111.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.46,Regular,0.091,Dairy,218.09,OUT003,1999,Medium,Tier 1,Departmental Store
+9.99,Regular,0.118,Snack Foods,148.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.13,Low Sugar,0.113,Dairy,114.59,OUT002,1998,Small,Tier 3,Food Mart
+12.79,No Sugar,0.041,Health and Hygiene,160.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.7,No Sugar,0.142,Household,105.59,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.45,Low Sugar,0.034,Dairy,133.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.9,No Sugar,0.018,Household,145.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.59,Low Sugar,0.046,Frozen Foods,176.65,OUT003,1999,Medium,Tier 1,Departmental Store
+13.94,Low Sugar,0.133,Snack Foods,150.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.7,Low Sugar,0.041,Seafood,86.35,OUT002,1998,Small,Tier 3,Food Mart
+11.48,Low Sugar,0.122,Dairy,153.27,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.5,Regular,0.091,Fruits and Vegetables,160.21,OUT003,1999,Medium,Tier 1,Departmental Store
+15.17,Regular,0.033,Snack Foods,200.39,OUT003,1999,Medium,Tier 1,Departmental Store
+13.39,No Sugar,0.019,Others,176.72,OUT003,1999,Medium,Tier 1,Departmental Store
+9.81,Low Sugar,0.086,Snack Foods,94.37,OUT002,1998,Small,Tier 3,Food Mart
+13.29,Low Sugar,0.121,Fruits and Vegetables,149.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.58,Low Sugar,0.031,Frozen Foods,126.4,OUT002,1998,Small,Tier 3,Food Mart
+14.05,No Sugar,0.04,Health and Hygiene,137.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.19,Regular,0.064,Snack Foods,150.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.75,Low Sugar,0.017,Snack Foods,154.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.86,No Sugar,0.034,Household,113.58,OUT002,1998,Small,Tier 3,Food Mart
+8.99,No Sugar,0.066,Health and Hygiene,83.37,OUT002,1998,Small,Tier 3,Food Mart
+13.74,Regular,0.098,Meat,164.13,OUT001,1987,High,Tier 2,Supermarket Type1
+10.88,Low Sugar,0.05,Fruits and Vegetables,134.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.28,Regular,0.137,Baking Goods,157.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.41,Low Sugar,0.09,Canned,159.61,OUT003,1999,Medium,Tier 1,Departmental Store
+14.42,Regular,0.038,Snack Foods,181.92,OUT001,1987,High,Tier 2,Supermarket Type1
+15.94,Regular,0.042,Snack Foods,146.67,OUT001,1987,High,Tier 2,Supermarket Type1
+13.65,No Sugar,0.077,Household,187.98,OUT001,1987,High,Tier 2,Supermarket Type1
+14.07,Low Sugar,0.014,Hard Drinks,190.42,OUT001,1987,High,Tier 2,Supermarket Type1
+10.88,Regular,0.031,Meat,138.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.27,Low Sugar,0.06,Fruits and Vegetables,105.33,OUT002,1998,Small,Tier 3,Food Mart
+12.57,Low Sugar,0.063,Snack Foods,162.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.67,No Sugar,0.046,Health and Hygiene,175.83,OUT001,1987,High,Tier 2,Supermarket Type1
+14.02,Low Sugar,0.054,Canned,156.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.51,Regular,0.058,Soft Drinks,154.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.66,Regular,0.136,Baking Goods,129.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.09,No Sugar,0.029,Household,88.75,OUT002,1998,Small,Tier 3,Food Mart
+12.84,Low Sugar,0.024,Frozen Foods,201.1,OUT001,1987,High,Tier 2,Supermarket Type1
+11.32,Low Sugar,0.17,Fruits and Vegetables,136.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.72,Low Sugar,0.043,Frozen Foods,152.56,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.2,reg,0.067,Fruits and Vegetables,161.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.46,Low Sugar,0.149,Baking Goods,183.73,OUT001,1987,High,Tier 2,Supermarket Type1
+11.12,Low Sugar,0.124,Snack Foods,104.86,OUT002,1998,Small,Tier 3,Food Mart
+11.25,Low Sugar,0.055,Snack Foods,169.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.0,Low Sugar,0.081,Soft Drinks,175.22,OUT001,1987,High,Tier 2,Supermarket Type1
+17.56,Low Sugar,0.139,Baking Goods,164.32,OUT003,1999,Medium,Tier 1,Departmental Store
+14.92,Low Sugar,0.123,Meat,147.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.34,No Sugar,0.12,Household,126.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.12,Regular,0.009,Dairy,57.41,OUT002,1998,Small,Tier 3,Food Mart
+10.31,Low Sugar,0.014,Canned,149.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.67,No Sugar,0.042,Health and Hygiene,162.7,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.14,Low Sugar,0.058,Soft Drinks,153.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.64,Low Sugar,0.155,Snack Foods,133.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.07,Low Sugar,0.086,Snack Foods,139.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.6,Low Sugar,0.066,Soft Drinks,138.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.03,No Sugar,0.034,Health and Hygiene,177.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.93,No Sugar,0.177,Health and Hygiene,143.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.07,Regular,0.015,Canned,179.76,OUT003,1999,Medium,Tier 1,Departmental Store
+14.64,No Sugar,0.016,Health and Hygiene,168.0,OUT003,1999,Medium,Tier 1,Departmental Store
+10.62,Low Sugar,0.061,Frozen Foods,116.5,OUT001,1987,High,Tier 2,Supermarket Type1
+11.94,Low Sugar,0.067,Soft Drinks,175.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.94,Regular,0.074,Canned,103.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.78,Regular,0.05,Baking Goods,167.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.86,Low Sugar,0.047,Fruits and Vegetables,112.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.44,Low Sugar,0.093,Dairy,137.86,OUT002,1998,Small,Tier 3,Food Mart
+9.19,No Sugar,0.009,Health and Hygiene,135.05,OUT001,1987,High,Tier 2,Supermarket Type1
+13.11,Low Sugar,0.035,Dairy,152.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.96,Low Sugar,0.104,Snack Foods,127.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.21,Regular,0.113,Dairy,80.14,OUT002,1998,Small,Tier 3,Food Mart
+15.89,Low Sugar,0.073,Baking Goods,141.69,OUT001,1987,High,Tier 2,Supermarket Type1
+13.2,Low Sugar,0.129,Snack Foods,119.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.58,Low Sugar,0.033,Frozen Foods,169.66,OUT003,1999,Medium,Tier 1,Departmental Store
+13.86,Low Sugar,0.032,Snack Foods,149.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.97,Low Sugar,0.039,Snack Foods,88.1,OUT002,1998,Small,Tier 3,Food Mart
+10.76,Low Sugar,0.08,Fruits and Vegetables,135.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.16,Low Sugar,0.012,Canned,158.13,OUT003,1999,Medium,Tier 1,Departmental Store
+15.69,No Sugar,0.022,Health and Hygiene,179.95,OUT001,1987,High,Tier 2,Supermarket Type1
+12.84,Low Sugar,0.066,Snack Foods,158.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.31,Low Sugar,0.1,Snack Foods,160.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.14,No Sugar,0.141,Health and Hygiene,135.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.8,Low Sugar,0.083,Hard Drinks,163.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.29,Regular,0.036,Meat,202.9,OUT001,1987,High,Tier 2,Supermarket Type1
+14.23,Low Sugar,0.048,Soft Drinks,173.95,OUT003,1999,Medium,Tier 1,Departmental Store
+16.89,Low Sugar,0.072,Meat,186.53,OUT003,1999,Medium,Tier 1,Departmental Store
+13.64,Low Sugar,0.154,Dairy,153.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.02,Low Sugar,0.044,Snack Foods,193.24,OUT001,1987,High,Tier 2,Supermarket Type1
+9.61,Regular,0.06,Fruits and Vegetables,128.02,OUT001,1987,High,Tier 2,Supermarket Type1
+10.05,Low Sugar,0.077,Frozen Foods,126.66,OUT001,1987,High,Tier 2,Supermarket Type1
+9.79,Low Sugar,0.062,Dairy,105.19,OUT002,1998,Small,Tier 3,Food Mart
+12.39,Regular,0.14,Breakfast,137.74,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.39,Low Sugar,0.021,Baking Goods,114.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.18,Low Sugar,0.093,Breads,202.49,OUT003,1999,Medium,Tier 1,Departmental Store
+15.61,No Sugar,0.022,Health and Hygiene,187.8,OUT003,1999,Medium,Tier 1,Departmental Store
+13.09,Regular,0.033,Snack Foods,163.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.09,Regular,0.079,Fruits and Vegetables,116.91,OUT001,1987,High,Tier 2,Supermarket Type1
+15.14,Low Sugar,0.089,Frozen Foods,214.63,OUT003,1999,Medium,Tier 1,Departmental Store
+14.31,Regular,0.035,Soft Drinks,191.13,OUT001,1987,High,Tier 2,Supermarket Type1
+12.61,Low Sugar,0.074,Frozen Foods,106.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.29,Low Sugar,0.017,Snack Foods,148.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.19,Regular,0.032,Fruits and Vegetables,140.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.87,Regular,0.06,Meat,162.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.99,Low Sugar,0.038,Snack Foods,164.5,OUT001,1987,High,Tier 2,Supermarket Type1
+10.15,Low Sugar,0.128,Starchy Foods,133.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.87,Low Sugar,0.058,Frozen Foods,140.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.15,Low Sugar,0.087,Snack Foods,151.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.14,Low Sugar,0.12,Soft Drinks,161.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.61,Regular,0.118,Snack Foods,154.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.66,Regular,0.026,Fruits and Vegetables,112.37,OUT002,1998,Small,Tier 3,Food Mart
+12.85,Regular,0.078,Fruits and Vegetables,170.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.66,No Sugar,0.119,Others,168.63,OUT001,1987,High,Tier 2,Supermarket Type1
+14.68,Low Sugar,0.108,Meat,220.49,OUT003,1999,Medium,Tier 1,Departmental Store
+14.12,Low Sugar,0.099,Baking Goods,126.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.07,Low Sugar,0.188,Fruits and Vegetables,123.16,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.94,Regular,0.046,Meat,132.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.89,No Sugar,0.11,Health and Hygiene,110.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.02,Low Sugar,0.066,Snack Foods,101.02,OUT002,1998,Small,Tier 3,Food Mart
+13.88,Regular,0.042,Dairy,138.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.04,Low Sugar,0.058,Snack Foods,91.53,OUT001,1987,High,Tier 2,Supermarket Type1
+12.13,Low Sugar,0.072,Soft Drinks,98.87,OUT001,1987,High,Tier 2,Supermarket Type1
+10.22,Low Sugar,0.053,Fruits and Vegetables,115.57,OUT002,1998,Small,Tier 3,Food Mart
+15.15,Low Sugar,0.066,Snack Foods,196.83,OUT001,1987,High,Tier 2,Supermarket Type1
+14.71,Regular,0.05,Meat,167.8,OUT003,1999,Medium,Tier 1,Departmental Store
+16.65,Low Sugar,0.018,Meat,148.38,OUT003,1999,Medium,Tier 1,Departmental Store
+11.33,No Sugar,0.083,Health and Hygiene,161.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.43,Low Sugar,0.021,Frozen Foods,108.43,OUT002,1998,Small,Tier 3,Food Mart
+13.17,Low Sugar,0.055,Snack Foods,145.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.44,Low Sugar,0.023,Meat,145.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.43,Low Sugar,0.037,Fruits and Vegetables,137.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.56,No Sugar,0.098,Household,94.4,OUT002,1998,Small,Tier 3,Food Mart
+10.82,Regular,0.043,Meat,172.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.8,Low Sugar,0.085,Frozen Foods,124.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.41,Low Sugar,0.029,Fruits and Vegetables,140.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.01,No Sugar,0.163,Others,164.5,OUT003,1999,Medium,Tier 1,Departmental Store
+14.22,Low Sugar,0.077,Baking Goods,148.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.22,No Sugar,0.233,Household,131.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.51,Low Sugar,0.041,Snack Foods,151.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.41,Low Sugar,0.055,Snack Foods,139.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.22,Low Sugar,0.032,Canned,137.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.99,Low Sugar,0.012,Soft Drinks,157.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.31,Low Sugar,0.068,Snack Foods,144.44,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.99,Low Sugar,0.04,Hard Drinks,97.16,OUT002,1998,Small,Tier 3,Food Mart
+17.01,Low Sugar,0.026,Canned,175.36,OUT003,1999,Medium,Tier 1,Departmental Store
+10.85,Low Sugar,0.027,Canned,62.8,OUT002,1998,Small,Tier 3,Food Mart
+16.21,Low Sugar,0.149,Dairy,153.28,OUT003,1999,Medium,Tier 1,Departmental Store
+9.81,Low Sugar,0.039,Frozen Foods,141.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.63,Low Sugar,0.044,Dairy,110.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.51,Low Sugar,0.039,Meat,122.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.62,No Sugar,0.166,Others,210.23,OUT003,1999,Medium,Tier 1,Departmental Store
+16.76,Low Sugar,0.08,Snack Foods,155.36,OUT001,1987,High,Tier 2,Supermarket Type1
+14.48,Low Sugar,0.128,Baking Goods,171.58,OUT003,1999,Medium,Tier 1,Departmental Store
+10.03,Regular,0.205,Baking Goods,166.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.15,Regular,0.065,Baking Goods,213.31,OUT003,1999,Medium,Tier 1,Departmental Store
+14.02,Low Sugar,0.021,Baking Goods,122.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.68,No Sugar,0.115,Household,127.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.4,Low Sugar,0.128,Fruits and Vegetables,177.14,OUT001,1987,High,Tier 2,Supermarket Type1
+11.72,Low Sugar,0.022,Meat,133.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.99,Regular,0.183,Frozen Foods,159.66,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.49,No Sugar,0.043,Household,153.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.21,Regular,0.165,Baking Goods,174.07,OUT001,1987,High,Tier 2,Supermarket Type1
+13.08,No Sugar,0.052,Health and Hygiene,202.0,OUT003,1999,Medium,Tier 1,Departmental Store
+16.24,Low Sugar,0.039,Baking Goods,169.19,OUT001,1987,High,Tier 2,Supermarket Type1
+12.96,No Sugar,0.011,Household,125.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.49,Low Sugar,0.125,Baking Goods,118.86,OUT001,1987,High,Tier 2,Supermarket Type1
+9.53,Low Sugar,0.025,Snack Foods,95.43,OUT002,1998,Small,Tier 3,Food Mart
+16.4,Regular,0.11,Fruits and Vegetables,171.86,OUT001,1987,High,Tier 2,Supermarket Type1
+15.49,Low Sugar,0.159,Canned,209.62,OUT003,1999,Medium,Tier 1,Departmental Store
+14.84,Low Sugar,0.078,Dairy,133.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.64,Regular,0.031,Dairy,162.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.75,Low Sugar,0.104,Dairy,148.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.01,Regular,0.089,Canned,96.1,OUT002,1998,Small,Tier 3,Food Mart
+10.48,Low Sugar,0.006,Frozen Foods,131.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.29,Low Sugar,0.022,Frozen Foods,165.01,OUT003,1999,Medium,Tier 1,Departmental Store
+12.36,Regular,0.026,Soft Drinks,98.31,OUT001,1987,High,Tier 2,Supermarket Type1
+13.56,Low Sugar,0.039,Canned,161.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.08,No Sugar,0.016,Health and Hygiene,106.32,OUT002,1998,Small,Tier 3,Food Mart
+10.11,No Sugar,0.031,Household,135.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.24,No Sugar,0.058,Health and Hygiene,61.15,OUT002,1998,Small,Tier 3,Food Mart
+8.31,Regular,0.092,Baking Goods,116.09,OUT002,1998,Small,Tier 3,Food Mart
+13.02,Low Sugar,0.021,Canned,148.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.44,Low Sugar,0.122,Fruits and Vegetables,154.64,OUT002,1998,Small,Tier 3,Food Mart
+14.81,No Sugar,0.164,Others,208.64,OUT003,1999,Medium,Tier 1,Departmental Store
+14.03,No Sugar,0.22,Household,161.49,OUT001,1987,High,Tier 2,Supermarket Type1
+12.6,Low Sugar,0.03,Dairy,142.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.08,Low Sugar,0.162,Canned,127.79,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.44,Regular,0.045,Fruits and Vegetables,131.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.65,Low Sugar,0.015,Dairy,194.72,OUT003,1999,Medium,Tier 1,Departmental Store
+17.08,Low Sugar,0.114,Fruits and Vegetables,156.15,OUT001,1987,High,Tier 2,Supermarket Type1
+13.2,Regular,0.118,Fruits and Vegetables,149.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.27,Regular,0.066,Fruits and Vegetables,127.65,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.98,Regular,0.048,Baking Goods,156.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.94,Low Sugar,0.138,Dairy,121.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.03,Regular,0.129,Snack Foods,100.64,OUT001,1987,High,Tier 2,Supermarket Type1
+8.93,Low Sugar,0.031,Snack Foods,126.48,OUT002,1998,Small,Tier 3,Food Mart
+11.85,Low Sugar,0.027,Snack Foods,143.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.12,Low Sugar,0.126,Starchy Foods,157.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.24,Low Sugar,0.067,Frozen Foods,188.7,OUT003,1999,Medium,Tier 1,Departmental Store
+14.26,Low Sugar,0.166,Dairy,133.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.42,Regular,0.178,Baking Goods,169.58,OUT001,1987,High,Tier 2,Supermarket Type1
+11.49,Low Sugar,0.119,Fruits and Vegetables,141.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.35,No Sugar,0.086,Household,142.58,OUT001,1987,High,Tier 2,Supermarket Type1
+10.97,Regular,0.016,Meat,138.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.93,No Sugar,0.025,Household,156.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.11,Low Sugar,0.129,Soft Drinks,153.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.11,No Sugar,0.297,Health and Hygiene,185.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.27,Regular,0.061,Frozen Foods,142.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.88,Low Sugar,0.098,Fruits and Vegetables,128.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.28,Low Sugar,0.021,Fruits and Vegetables,143.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.84,Regular,0.033,Frozen Foods,112.43,OUT002,1998,Small,Tier 3,Food Mart
+9.03,Low Sugar,0.015,Soft Drinks,146.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.48,Regular,0.032,Fruits and Vegetables,176.27,OUT003,1999,Medium,Tier 1,Departmental Store
+9.55,Regular,0.035,Dairy,144.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.12,No Sugar,0.031,Health and Hygiene,141.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.59,Low Sugar,0.126,Canned,165.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.96,Low Sugar,0.035,Frozen Foods,155.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.14,Low Sugar,0.104,Dairy,156.29,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.48,Regular,0.044,Fruits and Vegetables,105.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.45,Low Sugar,0.049,Fruits and Vegetables,146.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.43,No Sugar,0.065,Household,177.0,OUT003,1999,Medium,Tier 1,Departmental Store
+9.94,Low Sugar,0.032,Dairy,173.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.63,Low Sugar,0.011,Dairy,125.43,OUT001,1987,High,Tier 2,Supermarket Type1
+12.74,Low Sugar,0.04,Dairy,136.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.32,Regular,0.128,Fruits and Vegetables,149.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.25,No Sugar,0.038,Household,167.72,OUT003,1999,Medium,Tier 1,Departmental Store
+13.99,Low Sugar,0.036,Soft Drinks,129.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+6.47,Low Sugar,0.111,Frozen Foods,82.45,OUT002,1998,Small,Tier 3,Food Mart
+13.64,Regular,0.016,Dairy,155.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.51,Low Sugar,0.018,Snack Foods,186.06,OUT003,1999,Medium,Tier 1,Departmental Store
+12.77,Low Sugar,0.019,Snack Foods,117.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.38,Low Sugar,0.044,Snack Foods,206.95,OUT003,1999,Medium,Tier 1,Departmental Store
+14.3,Low Sugar,0.028,Snack Foods,122.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.14,Low Sugar,0.022,Fruits and Vegetables,158.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.17,Low Sugar,0.175,Frozen Foods,187.12,OUT001,1987,High,Tier 2,Supermarket Type1
+9.11,Low Sugar,0.016,Fruits and Vegetables,93.27,OUT002,1998,Small,Tier 3,Food Mart
+9.23,Low Sugar,0.027,Canned,145.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.13,Low Sugar,0.031,Snack Foods,149.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.22,Regular,0.016,Baking Goods,87.04,OUT002,1998,Small,Tier 3,Food Mart
+12.38,Low Sugar,0.015,Canned,146.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.41,Low Sugar,0.034,Fruits and Vegetables,146.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.2,Low Sugar,0.032,Snack Foods,96.67,OUT002,1998,Small,Tier 3,Food Mart
+11.44,Regular,0.097,Hard Drinks,126.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.77,Low Sugar,0.07,Starchy Foods,107.46,OUT002,1998,Small,Tier 3,Food Mart
+9.44,Low Sugar,0.016,Breads,125.39,OUT002,1998,Small,Tier 3,Food Mart
+12.36,No Sugar,0.098,Household,102.01,OUT001,1987,High,Tier 2,Supermarket Type1
+13.52,No Sugar,0.026,Household,112.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.59,Low Sugar,0.018,Fruits and Vegetables,125.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.9,Low Sugar,0.079,Soft Drinks,185.16,OUT001,1987,High,Tier 2,Supermarket Type1
+13.83,Low Sugar,0.052,Canned,122.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.38,Regular,0.164,Canned,146.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.13,Low Sugar,0.038,Meat,137.0,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.96,Regular,0.035,Breads,181.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.35,Low Sugar,0.013,Dairy,176.79,OUT003,1999,Medium,Tier 1,Departmental Store
+15.02,No Sugar,0.072,Household,174.62,OUT002,1998,Small,Tier 3,Food Mart
+14.31,Low Sugar,0.031,Snack Foods,173.3,OUT003,1999,Medium,Tier 1,Departmental Store
+10.87,Low Sugar,0.047,Fruits and Vegetables,103.68,OUT002,1998,Small,Tier 3,Food Mart
+9.35,Low Sugar,0.064,Fruits and Vegetables,111.63,OUT002,1998,Small,Tier 3,Food Mart
+9.1,Regular,0.055,Frozen Foods,139.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.15,Low Sugar,0.056,Baking Goods,106.33,OUT002,1998,Small,Tier 3,Food Mart
+13.27,Low Sugar,0.07,Frozen Foods,131.16,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.02,reg,0.184,Fruits and Vegetables,89.92,OUT002,1998,Small,Tier 3,Food Mart
+9.99,Low Sugar,0.162,Frozen Foods,116.09,OUT002,1998,Small,Tier 3,Food Mart
+10.06,Low Sugar,0.054,Starchy Foods,158.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.14,Regular,0.031,Frozen Foods,166.7,OUT003,1999,Medium,Tier 1,Departmental Store
+10.96,Regular,0.08,Baking Goods,124.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.77,Low Sugar,0.08,Fruits and Vegetables,113.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.87,Low Sugar,0.053,Frozen Foods,149.08,OUT003,1999,Medium,Tier 1,Departmental Store
+14.89,Low Sugar,0.056,Dairy,133.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.67,Regular,0.135,Canned,145.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.66,Low Sugar,0.075,Fruits and Vegetables,175.18,OUT001,1987,High,Tier 2,Supermarket Type1
+15.76,Low Sugar,0.015,Canned,141.45,OUT001,1987,High,Tier 2,Supermarket Type1
+12.29,Low Sugar,0.031,Fruits and Vegetables,126.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.05,No Sugar,0.073,Health and Hygiene,140.16,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.28,Regular,0.035,Baking Goods,188.91,OUT003,1999,Medium,Tier 1,Departmental Store
+12.2,Low Sugar,0.038,Dairy,122.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.29,Low Sugar,0.06,Snack Foods,112.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.07,Low Sugar,0.027,Meat,142.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.09,Low Sugar,0.033,Dairy,118.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.83,Regular,0.097,Fruits and Vegetables,125.42,OUT002,1998,Small,Tier 3,Food Mart
+10.64,Regular,0.178,Canned,120.48,OUT001,1987,High,Tier 2,Supermarket Type1
+14.11,Regular,0.044,Snack Foods,160.03,OUT001,1987,High,Tier 2,Supermarket Type1
+11.65,Regular,0.073,Snack Foods,130.48,OUT003,1999,Medium,Tier 1,Departmental Store
+12.22,No Sugar,0.047,Household,176.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.87,Low Sugar,0.083,Snack Foods,166.67,OUT001,1987,High,Tier 2,Supermarket Type1
+13.24,No Sugar,0.128,Health and Hygiene,136.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.98,Low Sugar,0.137,Frozen Foods,147.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.79,Regular,0.078,Snack Foods,120.9,OUT001,1987,High,Tier 2,Supermarket Type1
+12.7,Low Sugar,0.035,Fruits and Vegetables,179.62,OUT001,1987,High,Tier 2,Supermarket Type1
+13.96,Low Sugar,0.13,Breads,158.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.34,Regular,0.03,Canned,160.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.52,Regular,0.131,Soft Drinks,161.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.48,No Sugar,0.133,Others,196.6,OUT003,1999,Medium,Tier 1,Departmental Store
+14.09,Low Sugar,0.128,Snack Foods,178.38,OUT003,1999,Medium,Tier 1,Departmental Store
+13.66,Low Sugar,0.034,Dairy,113.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.47,Low Sugar,0.115,Dairy,170.55,OUT003,1999,Medium,Tier 1,Departmental Store
+13.99,Low Sugar,0.033,Fruits and Vegetables,140.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.47,Regular,0.104,Meat,165.38,OUT001,1987,High,Tier 2,Supermarket Type1
+11.59,No Sugar,0.039,Household,123.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.58,Regular,0.184,Canned,148.33,OUT003,1999,Medium,Tier 1,Departmental Store
+12.59,Low Sugar,0.036,Soft Drinks,137.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.8,reg,0.019,Snack Foods,192.77,OUT003,1999,Medium,Tier 1,Departmental Store
+11.86,Regular,0.124,Starchy Foods,170.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.44,Regular,0.057,Snack Foods,189.78,OUT003,1999,Medium,Tier 1,Departmental Store
+15.02,No Sugar,0.125,Household,197.08,OUT003,1999,Medium,Tier 1,Departmental Store
+14.09,Low Sugar,0.021,Soft Drinks,79.15,OUT001,1987,High,Tier 2,Supermarket Type1
+13.82,No Sugar,0.021,Health and Hygiene,162.84,OUT001,1987,High,Tier 2,Supermarket Type1
+14.09,Low Sugar,0.12,Frozen Foods,166.35,OUT001,1987,High,Tier 2,Supermarket Type1
+10.69,Low Sugar,0.025,Frozen Foods,146.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.01,No Sugar,0.082,Household,163.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.26,No Sugar,0.013,Household,163.94,OUT001,1987,High,Tier 2,Supermarket Type1
+12.04,No Sugar,0.086,Household,162.26,OUT002,1998,Small,Tier 3,Food Mart
+9.84,Regular,0.102,Baking Goods,136.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.76,Regular,0.121,Baking Goods,172.81,OUT001,1987,High,Tier 2,Supermarket Type1
+10.88,No Sugar,0.036,Health and Hygiene,152.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.43,Regular,0.108,Breakfast,159.35,OUT001,1987,High,Tier 2,Supermarket Type1
+14.66,Low Sugar,0.006,Fruits and Vegetables,167.38,OUT003,1999,Medium,Tier 1,Departmental Store
+13.91,Regular,0.103,Soft Drinks,151.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.91,Low Sugar,0.073,Baking Goods,209.66,OUT003,1999,Medium,Tier 1,Departmental Store
+13.07,No Sugar,0.054,Health and Hygiene,171.1,OUT001,1987,High,Tier 2,Supermarket Type1
+13.98,Regular,0.077,Fruits and Vegetables,176.77,OUT003,1999,Medium,Tier 1,Departmental Store
+11.07,Low Sugar,0.068,Soft Drinks,160.15,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.69,No Sugar,0.047,Health and Hygiene,159.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.74,Low Sugar,0.061,Frozen Foods,155.21,OUT003,1999,Medium,Tier 1,Departmental Store
+13.66,Regular,0.108,Frozen Foods,81.08,OUT001,1987,High,Tier 2,Supermarket Type1
+11.27,Low Sugar,0.082,Fruits and Vegetables,125.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.52,Low Sugar,0.061,Fruits and Vegetables,130.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.16,Low Sugar,0.109,Dairy,124.5,OUT001,1987,High,Tier 2,Supermarket Type1
+8.43,No Sugar,0.026,Health and Hygiene,137.92,OUT001,1987,High,Tier 2,Supermarket Type1
+13.39,Low Sugar,0.041,Snack Foods,159.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.03,Low Sugar,0.028,Snack Foods,172.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.44,Low Sugar,0.162,Dairy,152.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+6.85,Low Sugar,0.085,Canned,115.38,OUT002,1998,Small,Tier 3,Food Mart
+11.73,Regular,0.071,Canned,132.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.22,Regular,0.036,Fruits and Vegetables,162.57,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.88,No Sugar,0.095,Household,111.96,OUT001,1987,High,Tier 2,Supermarket Type1
+14.4,Low Sugar,0.025,Baking Goods,166.87,OUT003,1999,Medium,Tier 1,Departmental Store
+9.01,Low Sugar,0.084,Fruits and Vegetables,141.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.35,No Sugar,0.085,Others,229.03,OUT003,1999,Medium,Tier 1,Departmental Store
+10.88,Low Sugar,0.048,Breads,143.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.9,Regular,0.131,Snack Foods,120.62,OUT002,1998,Small,Tier 3,Food Mart
+13.51,Low Sugar,0.082,Fruits and Vegetables,142.16,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.32,Low Sugar,0.043,Fruits and Vegetables,137.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.71,Low Sugar,0.152,Dairy,172.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.41,No Sugar,0.042,Health and Hygiene,166.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.3,Low Sugar,0.024,Snack Foods,144.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.71,reg,0.058,Baking Goods,176.33,OUT003,1999,Medium,Tier 1,Departmental Store
+13.95,Low Sugar,0.073,Breads,104.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.75,Low Sugar,0.038,Meat,103.29,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.5,Regular,0.034,Fruits and Vegetables,115.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.28,Low Sugar,0.024,Soft Drinks,148.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.45,Low Sugar,0.013,Fruits and Vegetables,166.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.61,No Sugar,0.094,Household,135.24,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.82,Low Sugar,0.235,Soft Drinks,160.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.42,Low Sugar,0.027,Baking Goods,143.85,OUT002,1998,Small,Tier 3,Food Mart
+15.5,Regular,0.143,Snack Foods,163.11,OUT003,1999,Medium,Tier 1,Departmental Store
+12.7,No Sugar,0.061,Health and Hygiene,174.37,OUT001,1987,High,Tier 2,Supermarket Type1
+15.94,Low Sugar,0.046,Frozen Foods,195.24,OUT003,1999,Medium,Tier 1,Departmental Store
+12.04,No Sugar,0.064,Health and Hygiene,99.19,OUT001,1987,High,Tier 2,Supermarket Type1
+13.83,Regular,0.025,Snack Foods,143.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.87,Low Sugar,0.129,Snack Foods,142.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.51,reg,0.013,Baking Goods,89.51,OUT002,1998,Small,Tier 3,Food Mart
+16.69,Low Sugar,0.083,Frozen Foods,200.25,OUT003,1999,Medium,Tier 1,Departmental Store
+12.84,Regular,0.035,Canned,136.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.7,Regular,0.081,Starchy Foods,158.61,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.96,Low Sugar,0.034,Fruits and Vegetables,86.72,OUT002,1998,Small,Tier 3,Food Mart
+10.74,Low Sugar,0.018,Starchy Foods,136.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.85,Regular,0.076,Frozen Foods,107.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.37,Regular,0.128,Baking Goods,196.98,OUT003,1999,Medium,Tier 1,Departmental Store
+10.77,Low Sugar,0.049,Fruits and Vegetables,169.27,OUT003,1999,Medium,Tier 1,Departmental Store
+12.25,Low Sugar,0.073,Fruits and Vegetables,152.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.5,Low Sugar,0.066,Fruits and Vegetables,125.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.06,Low Sugar,0.081,Frozen Foods,207.19,OUT003,1999,Medium,Tier 1,Departmental Store
+12.77,Low Sugar,0.068,Fruits and Vegetables,140.79,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.71,Regular,0.033,Fruits and Vegetables,88.61,OUT003,1999,Medium,Tier 1,Departmental Store
+12.89,Regular,0.072,Breakfast,120.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.64,No Sugar,0.097,Household,130.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.15,Low Sugar,0.033,Baking Goods,140.79,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.52,No Sugar,0.058,Household,101.99,OUT002,1998,Small,Tier 3,Food Mart
+10.85,Regular,0.023,Snack Foods,129.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.82,No Sugar,0.035,Household,151.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.76,No Sugar,0.042,Health and Hygiene,140.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.8,Regular,0.033,Breakfast,176.82,OUT003,1999,Medium,Tier 1,Departmental Store
+16.67,Regular,0.129,Fruits and Vegetables,168.79,OUT001,1987,High,Tier 2,Supermarket Type1
+12.55,No Sugar,0.162,Household,157.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.8,Low Sugar,0.173,Dairy,159.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.71,Low Sugar,0.024,Snack Foods,197.02,OUT001,1987,High,Tier 2,Supermarket Type1
+13.36,No Sugar,0.142,Health and Hygiene,166.4,OUT001,1987,High,Tier 2,Supermarket Type1
+10.7,Low Sugar,0.089,Meat,112.28,OUT001,1987,High,Tier 2,Supermarket Type1
+12.45,Low Sugar,0.123,Meat,181.21,OUT001,1987,High,Tier 2,Supermarket Type1
+15.76,Low Sugar,0.046,Snack Foods,176.65,OUT001,1987,High,Tier 2,Supermarket Type1
+10.25,No Sugar,0.128,Health and Hygiene,115.45,OUT002,1998,Small,Tier 3,Food Mart
+13.36,Regular,0.104,Baking Goods,109.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.17,Regular,0.107,Meat,199.44,OUT003,1999,Medium,Tier 1,Departmental Store
+15.9,Low Sugar,0.076,Frozen Foods,198.33,OUT003,1999,Medium,Tier 1,Departmental Store
+14.42,No Sugar,0.049,Household,141.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.03,No Sugar,0.061,Health and Hygiene,150.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.96,Low Sugar,0.176,Fruits and Vegetables,161.83,OUT001,1987,High,Tier 2,Supermarket Type1
+11.55,Low Sugar,0.038,Dairy,152.41,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.92,Regular,0.121,Dairy,138.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.56,Low Sugar,0.019,Breakfast,140.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.12,Low Sugar,0.177,Dairy,206.69,OUT001,1987,High,Tier 2,Supermarket Type1
+13.53,Low Sugar,0.147,Canned,127.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.6,Low Sugar,0.042,Dairy,143.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.22,Low Sugar,0.031,Fruits and Vegetables,151.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.01,Regular,0.141,Breads,146.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.4,Low Sugar,0.066,Fruits and Vegetables,183.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.24,Regular,0.03,Starchy Foods,184.25,OUT003,1999,Medium,Tier 1,Departmental Store
+13.46,Low Sugar,0.052,Dairy,151.55,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.93,Low Sugar,0.085,Snack Foods,174.03,OUT001,1987,High,Tier 2,Supermarket Type1
+12.28,Regular,0.031,Frozen Foods,144.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.31,Low Sugar,0.046,Meat,174.14,OUT001,1987,High,Tier 2,Supermarket Type1
+13.17,Low Sugar,0.021,Dairy,158.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.47,Regular,0.01,Canned,146.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.25,Low Sugar,0.041,Hard Drinks,142.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.14,Low Sugar,0.021,Meat,160.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.39,Low Sugar,0.072,Snack Foods,175.0,OUT003,1999,Medium,Tier 1,Departmental Store
+14.72,Regular,0.052,Canned,160.76,OUT003,1999,Medium,Tier 1,Departmental Store
+10.49,Low Sugar,0.097,Breads,112.91,OUT002,1998,Small,Tier 3,Food Mart
+13.73,No Sugar,0.009,Household,205.17,OUT002,1998,Small,Tier 3,Food Mart
+11.33,Low Sugar,0.03,Dairy,145.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.15,Low Sugar,0.026,Meat,124.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.52,Low Sugar,0.011,Dairy,126.79,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.9,Low Sugar,0.056,Baking Goods,151.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.13,Regular,0.095,Snack Foods,116.75,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.87,Low Sugar,0.185,Fruits and Vegetables,126.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.82,Low Sugar,0.077,Dairy,88.15,OUT002,1998,Small,Tier 3,Food Mart
+17.65,Regular,0.102,Meat,179.13,OUT003,1999,Medium,Tier 1,Departmental Store
+12.54,Low Sugar,0.007,Snack Foods,176.79,OUT001,1987,High,Tier 2,Supermarket Type1
+11.78,Regular,0.022,Hard Drinks,117.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.55,Low Sugar,0.03,Snack Foods,132.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.64,Low Sugar,0.024,Canned,188.22,OUT003,1999,Medium,Tier 1,Departmental Store
+11.24,Low Sugar,0.067,Canned,94.45,OUT002,1998,Small,Tier 3,Food Mart
+15.25,Regular,0.085,Canned,122.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.71,No Sugar,0.082,Household,136.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.52,Low Sugar,0.024,Dairy,169.29,OUT001,1987,High,Tier 2,Supermarket Type1
+12.59,Low Sugar,0.039,Snack Foods,148.74,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.55,Low Sugar,0.077,Snack Foods,150.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.57,Low Sugar,0.036,Baking Goods,192.61,OUT003,1999,Medium,Tier 1,Departmental Store
+10.29,Low Sugar,0.089,Soft Drinks,145.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.37,Low Sugar,0.04,Dairy,161.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.85,Regular,0.17,Baking Goods,130.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.29,Low Sugar,0.123,Dairy,154.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.2,Low Sugar,0.017,Snack Foods,218.74,OUT003,1999,Medium,Tier 1,Departmental Store
+14.9,No Sugar,0.049,Health and Hygiene,171.89,OUT001,1987,High,Tier 2,Supermarket Type1
+11.55,Regular,0.023,Snack Foods,119.89,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.47,Regular,0.066,Snack Foods,134.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.34,Low Sugar,0.04,Frozen Foods,145.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,Low Sugar,0.104,Soft Drinks,110.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.53,Low Sugar,0.037,Dairy,169.09,OUT001,1987,High,Tier 2,Supermarket Type1
+12.8,Low Sugar,0.046,Baking Goods,177.69,OUT001,1987,High,Tier 2,Supermarket Type1
+14.07,Regular,0.077,Canned,197.49,OUT001,1987,High,Tier 2,Supermarket Type1
+13.62,No Sugar,0.064,Household,173.0,OUT003,1999,Medium,Tier 1,Departmental Store
+12.58,Low Sugar,0.059,Dairy,146.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.38,Low Sugar,0.039,Dairy,153.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.37,Regular,0.013,Fruits and Vegetables,121.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.02,Low Sugar,0.132,Baking Goods,187.35,OUT003,1999,Medium,Tier 1,Departmental Store
+12.12,Low Sugar,0.099,Canned,150.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.53,Regular,0.036,Canned,102.32,OUT002,1998,Small,Tier 3,Food Mart
+15.0,No Sugar,0.064,Household,188.52,OUT001,1987,High,Tier 2,Supermarket Type1
+13.37,No Sugar,0.161,Health and Hygiene,163.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.51,Low Sugar,0.038,Fruits and Vegetables,98.6,OUT002,1998,Small,Tier 3,Food Mart
+11.11,Regular,0.105,Snack Foods,134.32,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.95,Regular,0.085,Baking Goods,198.93,OUT003,1999,Medium,Tier 1,Departmental Store
+14.01,Low Sugar,0.054,Meat,151.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.79,Low Sugar,0.006,Fruits and Vegetables,161.0,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.85,Low Sugar,0.13,Baking Goods,182.46,OUT001,1987,High,Tier 2,Supermarket Type1
+13.6,No Sugar,0.062,Household,141.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.33,Low Sugar,0.11,Soft Drinks,118.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.97,Low Sugar,0.011,Meat,169.76,OUT001,1987,High,Tier 2,Supermarket Type1
+9.25,No Sugar,0.015,Health and Hygiene,117.89,OUT002,1998,Small,Tier 3,Food Mart
+16.17,Regular,0.156,Canned,132.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.96,Regular,0.015,Snack Foods,172.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.59,Low Sugar,0.108,Fruits and Vegetables,156.67,OUT003,1999,Medium,Tier 1,Departmental Store
+15.67,Regular,0.045,Fruits and Vegetables,181.27,OUT001,1987,High,Tier 2,Supermarket Type1
+14.09,Regular,0.016,Frozen Foods,147.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.15,Regular,0.105,Baking Goods,140.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.17,Low Sugar,0.021,Baking Goods,139.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.37,Low Sugar,0.099,Canned,200.2,OUT003,1999,Medium,Tier 1,Departmental Store
+13.0,Low Sugar,0.047,Hard Drinks,191.22,OUT003,1999,Medium,Tier 1,Departmental Store
+13.37,Low Sugar,0.026,Snack Foods,153.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.45,Regular,0.032,Canned,148.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.23,Low Sugar,0.052,Snack Foods,160.56,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.94,Low Sugar,0.057,Fruits and Vegetables,181.81,OUT001,1987,High,Tier 2,Supermarket Type1
+9.64,Regular,0.039,Snack Foods,104.87,OUT002,1998,Small,Tier 3,Food Mart
+12.97,Low Sugar,0.04,Dairy,165.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.64,Low Sugar,0.116,Fruits and Vegetables,105.07,OUT002,1998,Small,Tier 3,Food Mart
+10.32,Low Sugar,0.14,Fruits and Vegetables,163.29,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.44,Low Sugar,0.03,Dairy,97.25,OUT002,1998,Small,Tier 3,Food Mart
+16.06,Low Sugar,0.106,Hard Drinks,169.48,OUT001,1987,High,Tier 2,Supermarket Type1
+8.84,Low Sugar,0.017,Baking Goods,85.76,OUT002,1998,Small,Tier 3,Food Mart
+12.24,No Sugar,0.094,Household,122.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.21,Regular,0.174,Fruits and Vegetables,172.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.34,Regular,0.092,Snack Foods,139.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.48,Regular,0.129,Frozen Foods,142.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.94,Regular,0.036,Baking Goods,191.07,OUT001,1987,High,Tier 2,Supermarket Type1
+10.38,Regular,0.091,Meat,132.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.58,Low Sugar,0.016,Fruits and Vegetables,144.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.94,Regular,0.028,Canned,114.81,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.58,Low Sugar,0.023,Baking Goods,114.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.36,Low Sugar,0.026,Snack Foods,173.03,OUT001,1987,High,Tier 2,Supermarket Type1
+12.5,reg,0.071,Canned,144.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.38,Regular,0.014,Canned,165.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.86,Low Sugar,0.024,Canned,137.9,OUT001,1987,High,Tier 2,Supermarket Type1
+8.34,Regular,0.024,Canned,125.95,OUT002,1998,Small,Tier 3,Food Mart
+11.65,Regular,0.154,Canned,157.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.85,No Sugar,0.049,Others,113.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.96,Low Sugar,0.077,Dairy,109.14,OUT002,1998,Small,Tier 3,Food Mart
+11.76,Regular,0.093,Canned,169.01,OUT002,1998,Small,Tier 3,Food Mart
+11.48,Low Sugar,0.049,Canned,87.21,OUT003,1999,Medium,Tier 1,Departmental Store
+14.31,No Sugar,0.102,Household,173.86,OUT003,1999,Medium,Tier 1,Departmental Store
+14.14,Low Sugar,0.061,Dairy,133.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.03,Low Sugar,0.035,Breads,138.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.88,Low Sugar,0.099,Snack Foods,164.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.98,Low Sugar,0.027,Meat,204.34,OUT001,1987,High,Tier 2,Supermarket Type1
+12.33,Low Sugar,0.185,Hard Drinks,159.15,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.89,Low Sugar,0.016,Breads,143.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.86,Regular,0.1,Soft Drinks,139.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.26,Low Sugar,0.046,Baking Goods,96.74,OUT001,1987,High,Tier 2,Supermarket Type1
+9.13,Low Sugar,0.021,Dairy,134.46,OUT001,1987,High,Tier 2,Supermarket Type1
+15.64,No Sugar,0.049,Household,174.12,OUT001,1987,High,Tier 2,Supermarket Type1
+14.54,reg,0.035,Fruits and Vegetables,186.44,OUT001,1987,High,Tier 2,Supermarket Type1
+10.76,Regular,0.038,Snack Foods,79.01,OUT002,1998,Small,Tier 3,Food Mart
+9.39,No Sugar,0.09,Health and Hygiene,191.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.73,Low Sugar,0.04,Fruits and Vegetables,157.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.17,Low Sugar,0.164,Meat,146.39,OUT001,1987,High,Tier 2,Supermarket Type1
+10.9,reg,0.066,Snack Foods,155.17,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.24,Low Sugar,0.045,Fruits and Vegetables,130.95,OUT001,1987,High,Tier 2,Supermarket Type1
+11.17,Regular,0.085,Meat,166.17,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.52,Low Sugar,0.127,Frozen Foods,165.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.11,Low Sugar,0.074,Fruits and Vegetables,126.6,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.89,Low Sugar,0.079,Hard Drinks,163.86,OUT001,1987,High,Tier 2,Supermarket Type1
+12.46,Low Sugar,0.011,Soft Drinks,144.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.84,Regular,0.006,Snack Foods,89.17,OUT002,1998,Small,Tier 3,Food Mart
+13.68,Low Sugar,0.041,Hard Drinks,196.53,OUT001,1987,High,Tier 2,Supermarket Type1
+14.41,Low Sugar,0.12,Snack Foods,202.29,OUT001,1987,High,Tier 2,Supermarket Type1
+12.47,Low Sugar,0.021,Baking Goods,66.16,OUT002,1998,Small,Tier 3,Food Mart
+17.28,Low Sugar,0.098,Frozen Foods,176.49,OUT003,1999,Medium,Tier 1,Departmental Store
+15.89,No Sugar,0.091,Health and Hygiene,153.77,OUT003,1999,Medium,Tier 1,Departmental Store
+11.24,Low Sugar,0.128,Dairy,153.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.88,Regular,0.068,Fruits and Vegetables,159.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.26,Low Sugar,0.039,Snack Foods,141.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.24,No Sugar,0.03,Household,128.9,OUT001,1987,High,Tier 2,Supermarket Type1
+16.39,Low Sugar,0.059,Starchy Foods,185.65,OUT003,1999,Medium,Tier 1,Departmental Store
+15.04,No Sugar,0.018,Others,135.55,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.4,Low Sugar,0.126,Dairy,147.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.43,Regular,0.094,Canned,135.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.09,Low Sugar,0.071,Fruits and Vegetables,156.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.46,Low Sugar,0.017,Hard Drinks,106.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.75,No Sugar,0.028,Household,99.85,OUT002,1998,Small,Tier 3,Food Mart
+12.57,No Sugar,0.018,Household,118.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.34,Low Sugar,0.01,Fruits and Vegetables,134.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.48,Low Sugar,0.074,Breakfast,120.47,OUT002,1998,Small,Tier 3,Food Mart
+10.76,Regular,0.055,Frozen Foods,157.81,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.42,Low Sugar,0.028,Dairy,181.59,OUT001,1987,High,Tier 2,Supermarket Type1
+10.24,Low Sugar,0.056,Fruits and Vegetables,114.45,OUT002,1998,Small,Tier 3,Food Mart
+15.15,Low Sugar,0.048,Fruits and Vegetables,178.89,OUT001,1987,High,Tier 2,Supermarket Type1
+14.41,Low Sugar,0.227,Meat,169.72,OUT003,1999,Medium,Tier 1,Departmental Store
+10.55,No Sugar,0.041,Household,181.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.41,Regular,0.012,Fruits and Vegetables,134.61,OUT002,1998,Small,Tier 3,Food Mart
+15.08,Low Sugar,0.14,Dairy,193.21,OUT001,1987,High,Tier 2,Supermarket Type1
+15.68,No Sugar,0.032,Household,137.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.49,Low Sugar,0.007,Snack Foods,110.12,OUT002,1998,Small,Tier 3,Food Mart
+14.86,Low Sugar,0.031,Canned,190.16,OUT001,1987,High,Tier 2,Supermarket Type1
+11.26,Low Sugar,0.104,Dairy,133.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.99,Low Sugar,0.126,Frozen Foods,148.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.44,Low Sugar,0.085,Meat,110.21,OUT001,1987,High,Tier 2,Supermarket Type1
+15.07,Low Sugar,0.021,Snack Foods,146.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.09,Low Sugar,0.018,Snack Foods,111.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.96,Low Sugar,0.057,Canned,180.06,OUT003,1999,Medium,Tier 1,Departmental Store
+12.39,Low Sugar,0.026,Canned,160.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.74,Low Sugar,0.039,Breads,148.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.23,Regular,0.026,Meat,136.92,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.12,Regular,0.175,Canned,120.08,OUT001,1987,High,Tier 2,Supermarket Type1
+12.87,Regular,0.057,Fruits and Vegetables,151.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.02,Regular,0.166,Dairy,164.54,OUT003,1999,Medium,Tier 1,Departmental Store
+13.68,Regular,0.041,Dairy,137.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.97,No Sugar,0.012,Household,184.88,OUT003,1999,Medium,Tier 1,Departmental Store
+11.15,Low Sugar,0.031,Snack Foods,132.22,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.18,Low Sugar,0.053,Dairy,152.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.8,No Sugar,0.083,Health and Hygiene,127.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.49,Low Sugar,0.034,Snack Foods,140.41,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.47,No Sugar,0.09,Health and Hygiene,157.41,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.21,Low Sugar,0.059,Soft Drinks,151.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.53,Regular,0.136,Baking Goods,133.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.7,No Sugar,0.062,Health and Hygiene,149.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.38,Low Sugar,0.025,Dairy,184.71,OUT003,1999,Medium,Tier 1,Departmental Store
+15.67,Low Sugar,0.036,Hard Drinks,180.71,OUT001,1987,High,Tier 2,Supermarket Type1
+12.81,No Sugar,0.173,Health and Hygiene,104.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.11,Low Sugar,0.051,Baking Goods,110.75,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.47,Low Sugar,0.031,Dairy,160.95,OUT003,1999,Medium,Tier 1,Departmental Store
+8.95,Low Sugar,0.129,Meat,113.79,OUT002,1998,Small,Tier 3,Food Mart
+9.23,Low Sugar,0.08,Soft Drinks,176.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.07,Low Sugar,0.089,Snack Foods,122.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.32,Low Sugar,0.071,Fruits and Vegetables,149.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.54,Regular,0.079,Soft Drinks,168.78,OUT001,1987,High,Tier 2,Supermarket Type1
+10.59,Low Sugar,0.175,Baking Goods,145.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.44,Low Sugar,0.05,Dairy,115.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.13,Regular,0.01,Snack Foods,97.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.36,Regular,0.021,Meat,137.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.18,Regular,0.028,Breads,156.32,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.27,Low Sugar,0.01,Snack Foods,184.71,OUT001,1987,High,Tier 2,Supermarket Type1
+7.6,No Sugar,0.063,Household,134.67,OUT002,1998,Small,Tier 3,Food Mart
+10.4,Low Sugar,0.064,Fruits and Vegetables,129.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.82,Low Sugar,0.049,Soft Drinks,117.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.5,Regular,0.106,Fruits and Vegetables,171.36,OUT003,1999,Medium,Tier 1,Departmental Store
+11.51,Regular,0.05,Canned,133.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.43,Regular,0.065,Baking Goods,99.29,OUT002,1998,Small,Tier 3,Food Mart
+12.66,No Sugar,0.129,Health and Hygiene,136.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.74,Low Sugar,0.085,Hard Drinks,187.29,OUT001,1987,High,Tier 2,Supermarket Type1
+11.16,No Sugar,0.077,Health and Hygiene,145.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.5,Low Sugar,0.021,Frozen Foods,126.12,OUT001,1987,High,Tier 2,Supermarket Type1
+14.56,Low Sugar,0.039,Baking Goods,156.96,OUT001,1987,High,Tier 2,Supermarket Type1
+13.35,Low Sugar,0.034,Baking Goods,138.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.14,Regular,0.034,Frozen Foods,97.35,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.07,Low Sugar,0.077,Meat,131.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.35,No Sugar,0.149,Household,150.59,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.7,Regular,0.04,Snack Foods,183.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.01,Low Sugar,0.026,Canned,117.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.19,Low Sugar,0.039,Frozen Foods,143.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.39,Regular,0.059,Fruits and Vegetables,134.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.31,Regular,0.083,Dairy,165.0,OUT002,1998,Small,Tier 3,Food Mart
+16.08,Low Sugar,0.232,Soft Drinks,205.12,OUT003,1999,Medium,Tier 1,Departmental Store
+11.37,Regular,0.015,Snack Foods,138.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.0,Regular,0.042,Breakfast,165.12,OUT001,1987,High,Tier 2,Supermarket Type1
+9.15,Regular,0.106,Hard Drinks,104.7,OUT002,1998,Small,Tier 3,Food Mart
+11.41,Low Sugar,0.061,Snack Foods,137.23,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.55,No Sugar,0.092,Health and Hygiene,148.29,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.92,Low Sugar,0.074,Canned,180.0,OUT003,1999,Medium,Tier 1,Departmental Store
+11.26,Regular,0.105,Fruits and Vegetables,154.4,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.75,Low Sugar,0.153,Snack Foods,173.07,OUT003,1999,Medium,Tier 1,Departmental Store
+16.45,Low Sugar,0.021,Frozen Foods,199.29,OUT003,1999,Medium,Tier 1,Departmental Store
+13.31,Low Sugar,0.011,Hard Drinks,148.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.45,No Sugar,0.173,Household,181.9,OUT003,1999,Medium,Tier 1,Departmental Store
+11.69,Low Sugar,0.047,Dairy,133.27,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.62,Regular,0.055,Baking Goods,141.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.54,Regular,0.015,Soft Drinks,134.74,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.16,Low Sugar,0.061,Snack Foods,185.32,OUT003,1999,Medium,Tier 1,Departmental Store
+11.86,No Sugar,0.042,Household,138.15,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.51,Regular,0.121,Baking Goods,149.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.99,Low Sugar,0.057,Breakfast,145.0,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.36,reg,0.024,Hard Drinks,160.21,OUT001,1987,High,Tier 2,Supermarket Type1
+10.61,No Sugar,0.03,Household,114.99,OUT001,1987,High,Tier 2,Supermarket Type1
+15.27,Low Sugar,0.076,Soft Drinks,145.34,OUT001,1987,High,Tier 2,Supermarket Type1
+13.68,No Sugar,0.157,Household,159.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.77,Low Sugar,0.035,Canned,154.41,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.42,Regular,0.076,Frozen Foods,116.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.96,No Sugar,0.19,Household,109.74,OUT002,1998,Small,Tier 3,Food Mart
+14.45,Regular,0.024,Snack Foods,86.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.97,Low Sugar,0.02,Fruits and Vegetables,127.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.27,Regular,0.022,Hard Drinks,127.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.83,No Sugar,0.1,Health and Hygiene,134.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.18,Low Sugar,0.027,Soft Drinks,147.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.16,Low Sugar,0.053,Fruits and Vegetables,158.08,OUT001,1987,High,Tier 2,Supermarket Type1
+13.67,Low Sugar,0.069,Canned,136.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.94,Low Sugar,0.011,Snack Foods,122.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.25,No Sugar,0.015,Household,127.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.67,Low Sugar,0.028,Breads,150.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.25,No Sugar,0.154,Household,179.2,OUT003,1999,Medium,Tier 1,Departmental Store
+11.91,No Sugar,0.045,Household,122.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.28,Regular,0.171,Baking Goods,141.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.18,Low Sugar,0.056,Fruits and Vegetables,164.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.26,Low Sugar,0.1,Hard Drinks,138.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+18.37,Low Sugar,0.05,Dairy,169.17,OUT003,1999,Medium,Tier 1,Departmental Store
+13.65,Regular,0.151,Frozen Foods,142.14,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.68,Low Sugar,0.156,Canned,150.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.98,Low Sugar,0.086,Fruits and Vegetables,125.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.94,Regular,0.074,Frozen Foods,126.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.98,Low Sugar,0.103,Baking Goods,147.47,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.09,Low Sugar,0.011,Snack Foods,151.69,OUT001,1987,High,Tier 2,Supermarket Type1
+14.06,Low Sugar,0.056,Frozen Foods,209.76,OUT003,1999,Medium,Tier 1,Departmental Store
+14.43,No Sugar,0.186,Others,210.3,OUT003,1999,Medium,Tier 1,Departmental Store
+16.83,Low Sugar,0.051,Dairy,173.25,OUT003,1999,Medium,Tier 1,Departmental Store
+10.87,No Sugar,0.026,Health and Hygiene,141.53,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.25,Low Sugar,0.063,Baking Goods,168.91,OUT001,1987,High,Tier 2,Supermarket Type1
+12.37,No Sugar,0.038,Household,129.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.3,reg,0.174,Soft Drinks,179.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.5,Low Sugar,0.081,Baking Goods,142.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.61,No Sugar,0.076,Health and Hygiene,122.09,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.5,Regular,0.067,Canned,194.8,OUT001,1987,High,Tier 2,Supermarket Type1
+12.87,reg,0.035,Seafood,181.65,OUT003,1999,Medium,Tier 1,Departmental Store
+11.29,Low Sugar,0.015,Canned,147.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.75,Low Sugar,0.128,Baking Goods,152.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.0,No Sugar,0.038,Household,139.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.9,Low Sugar,0.036,Snack Foods,97.0,OUT002,1998,Small,Tier 3,Food Mart
+8.88,Low Sugar,0.115,Dairy,124.27,OUT002,1998,Small,Tier 3,Food Mart
+13.37,No Sugar,0.156,Health and Hygiene,168.63,OUT001,1987,High,Tier 2,Supermarket Type1
+14.62,Low Sugar,0.027,Dairy,184.18,OUT001,1987,High,Tier 2,Supermarket Type1
+16.67,Low Sugar,0.089,Snack Foods,182.92,OUT003,1999,Medium,Tier 1,Departmental Store
+12.63,No Sugar,0.05,Household,207.07,OUT001,1987,High,Tier 2,Supermarket Type1
+14.93,No Sugar,0.064,Household,148.93,OUT001,1987,High,Tier 2,Supermarket Type1
+9.86,Regular,0.057,Frozen Foods,102.3,OUT003,1999,Medium,Tier 1,Departmental Store
+14.42,Regular,0.07,Meat,155.14,OUT001,1987,High,Tier 2,Supermarket Type1
+13.25,Low Sugar,0.127,Hard Drinks,148.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.64,Low Sugar,0.12,Dairy,175.83,OUT001,1987,High,Tier 2,Supermarket Type1
+11.1,Low Sugar,0.053,Breads,122.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.61,Regular,0.102,Seafood,108.18,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.81,Regular,0.036,Snack Foods,121.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.45,Low Sugar,0.038,Snack Foods,160.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.53,Low Sugar,0.188,Frozen Foods,77.56,OUT002,1998,Small,Tier 3,Food Mart
+14.64,No Sugar,0.023,Household,176.9,OUT001,1987,High,Tier 2,Supermarket Type1
+13.1,Regular,0.03,Frozen Foods,157.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.16,Regular,0.112,Dairy,129.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.89,Regular,0.036,Dairy,151.52,OUT002,1998,Small,Tier 3,Food Mart
+14.51,Regular,0.021,Meat,143.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.96,Low Sugar,0.011,Baking Goods,102.94,OUT002,1998,Small,Tier 3,Food Mart
+9.81,Low Sugar,0.086,Starchy Foods,131.38,OUT001,1987,High,Tier 2,Supermarket Type1
+9.13,Regular,0.046,Fruits and Vegetables,129.36,OUT003,1999,Medium,Tier 1,Departmental Store
+13.37,Regular,0.164,Baking Goods,143.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.49,Low Sugar,0.064,Frozen Foods,153.55,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.51,Regular,0.044,Fruits and Vegetables,128.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.09,No Sugar,0.123,Health and Hygiene,148.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.29,Low Sugar,0.019,Baking Goods,207.55,OUT003,1999,Medium,Tier 1,Departmental Store
+11.35,Low Sugar,0.036,Fruits and Vegetables,129.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.81,Low Sugar,0.103,Snack Foods,151.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.99,Low Sugar,0.089,Snack Foods,144.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.76,Regular,0.053,Snack Foods,104.89,OUT002,1998,Small,Tier 3,Food Mart
+13.12,No Sugar,0.032,Household,132.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.89,Regular,0.118,Fruits and Vegetables,166.17,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.02,Regular,0.089,Frozen Foods,153.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.0,No Sugar,0.047,Others,195.3,OUT001,1987,High,Tier 2,Supermarket Type1
+11.55,Low Sugar,0.093,Breads,115.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.56,Low Sugar,0.038,Frozen Foods,97.45,OUT002,1998,Small,Tier 3,Food Mart
+16.04,Low Sugar,0.051,Soft Drinks,200.74,OUT003,1999,Medium,Tier 1,Departmental Store
+17.54,Low Sugar,0.041,Snack Foods,159.44,OUT003,1999,Medium,Tier 1,Departmental Store
+9.39,Low Sugar,0.157,Canned,75.32,OUT002,1998,Small,Tier 3,Food Mart
+10.79,No Sugar,0.049,Health and Hygiene,109.32,OUT002,1998,Small,Tier 3,Food Mart
+13.82,No Sugar,0.104,Household,197.84,OUT001,1987,High,Tier 2,Supermarket Type1
+13.09,Low Sugar,0.027,Fruits and Vegetables,155.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.8,Regular,0.082,Seafood,163.81,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.33,Low Sugar,0.026,Dairy,105.6,OUT001,1987,High,Tier 2,Supermarket Type1
+13.53,No Sugar,0.149,Health and Hygiene,144.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.31,Low Sugar,0.008,Canned,166.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.62,Low Sugar,0.028,Snack Foods,104.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.21,Regular,0.057,Meat,124.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.99,Low Sugar,0.042,Fruits and Vegetables,160.1,OUT003,1999,Medium,Tier 1,Departmental Store
+11.33,Low Sugar,0.041,Meat,124.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.5,Regular,0.029,Fruits and Vegetables,185.02,OUT001,1987,High,Tier 2,Supermarket Type1
+5.13,Low Sugar,0.066,Canned,137.69,OUT002,1998,Small,Tier 3,Food Mart
+14.11,Regular,0.023,Frozen Foods,167.1,OUT001,1987,High,Tier 2,Supermarket Type1
+9.02,Low Sugar,0.073,Frozen Foods,108.16,OUT002,1998,Small,Tier 3,Food Mart
+17.15,Regular,0.019,Fruits and Vegetables,142.09,OUT003,1999,Medium,Tier 1,Departmental Store
+10.9,Low Sugar,0.029,Dairy,131.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.32,Regular,0.038,Baking Goods,104.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.33,Regular,0.082,Dairy,135.39,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.05,Low Sugar,0.057,Canned,113.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.43,Low Sugar,0.123,Snack Foods,162.17,OUT003,1999,Medium,Tier 1,Departmental Store
+9.97,Low Sugar,0.038,Meat,137.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.35,Regular,0.126,Breads,111.24,OUT001,1987,High,Tier 2,Supermarket Type1
+12.61,Low Sugar,0.025,Snack Foods,152.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.31,Low Sugar,0.036,Fruits and Vegetables,112.2,OUT001,1987,High,Tier 2,Supermarket Type1
+11.08,Low Sugar,0.066,Fruits and Vegetables,111.41,OUT001,1987,High,Tier 2,Supermarket Type1
+17.14,Regular,0.036,Fruits and Vegetables,204.78,OUT003,1999,Medium,Tier 1,Departmental Store
+16.02,Regular,0.049,Snack Foods,177.08,OUT001,1987,High,Tier 2,Supermarket Type1
+15.98,Regular,0.091,Dairy,170.85,OUT003,1999,Medium,Tier 1,Departmental Store
+9.89,Low Sugar,0.049,Meat,111.6,OUT002,1998,Small,Tier 3,Food Mart
+12.29,Regular,0.093,Soft Drinks,143.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.16,Low Sugar,0.052,Fruits and Vegetables,151.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.68,Low Sugar,0.018,Baking Goods,163.02,OUT001,1987,High,Tier 2,Supermarket Type1
+12.48,Low Sugar,0.066,Snack Foods,109.64,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.63,Regular,0.015,Frozen Foods,180.84,OUT001,1987,High,Tier 2,Supermarket Type1
+11.35,Regular,0.018,Meat,84.89,OUT002,1998,Small,Tier 3,Food Mart
+15.23,Low Sugar,0.047,Soft Drinks,158.9,OUT003,1999,Medium,Tier 1,Departmental Store
+12.97,Regular,0.064,Snack Foods,177.78,OUT001,1987,High,Tier 2,Supermarket Type1
+16.85,No Sugar,0.058,Health and Hygiene,170.34,OUT003,1999,Medium,Tier 1,Departmental Store
+12.72,Low Sugar,0.04,Dairy,146.46,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.47,Low Sugar,0.094,Fruits and Vegetables,152.2,OUT001,1987,High,Tier 2,Supermarket Type1
+11.55,Regular,0.053,Starchy Foods,153.55,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.38,Low Sugar,0.128,Fruits and Vegetables,127.45,OUT001,1987,High,Tier 2,Supermarket Type1
+14.25,Regular,0.053,Snack Foods,170.39,OUT003,1999,Medium,Tier 1,Departmental Store
+10.49,Low Sugar,0.055,Soft Drinks,84.61,OUT002,1998,Small,Tier 3,Food Mart
+9.35,Regular,0.034,Frozen Foods,115.31,OUT002,1998,Small,Tier 3,Food Mart
+12.11,Regular,0.282,Frozen Foods,125.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.28,No Sugar,0.042,Health and Hygiene,179.4,OUT003,1999,Medium,Tier 1,Departmental Store
+15.06,Regular,0.014,Soft Drinks,146.66,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.0,Low Sugar,0.048,Snack Foods,148.72,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,Regular,0.01,Baking Goods,173.23,OUT001,1987,High,Tier 2,Supermarket Type1
+6.71,Low Sugar,0.129,Fruits and Vegetables,65.21,OUT002,1998,Small,Tier 3,Food Mart
+12.41,Low Sugar,0.13,Baking Goods,171.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.91,No Sugar,0.12,Health and Hygiene,128.0,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.88,Low Sugar,0.042,Frozen Foods,189.31,OUT001,1987,High,Tier 2,Supermarket Type1
+17.54,Low Sugar,0.012,Soft Drinks,217.37,OUT003,1999,Medium,Tier 1,Departmental Store
+9.37,Low Sugar,0.068,Snack Foods,104.81,OUT002,1998,Small,Tier 3,Food Mart
+12.21,No Sugar,0.042,Health and Hygiene,147.73,OUT002,1998,Small,Tier 3,Food Mart
+13.69,No Sugar,0.062,Household,155.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.36,Low Sugar,0.043,Hard Drinks,126.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.59,Low Sugar,0.139,Baking Goods,158.35,OUT003,1999,Medium,Tier 1,Departmental Store
+11.92,Regular,0.062,Breads,131.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.22,Low Sugar,0.074,Baking Goods,135.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.58,Low Sugar,0.18,Snack Foods,140.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.61,Regular,0.014,Snack Foods,157.95,OUT001,1987,High,Tier 2,Supermarket Type1
+12.18,Low Sugar,0.061,Soft Drinks,154.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.21,Regular,0.176,Dairy,144.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.84,Low Sugar,0.069,Baking Goods,171.47,OUT003,1999,Medium,Tier 1,Departmental Store
+12.72,Regular,0.054,Snack Foods,186.18,OUT003,1999,Medium,Tier 1,Departmental Store
+13.84,Regular,0.118,Fruits and Vegetables,153.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.65,Regular,0.035,Fruits and Vegetables,106.78,OUT002,1998,Small,Tier 3,Food Mart
+12.65,Low Sugar,0.072,Frozen Foods,201.52,OUT001,1987,High,Tier 2,Supermarket Type1
+11.51,Regular,0.023,Frozen Foods,138.15,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.32,Regular,0.022,Snack Foods,124.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.93,Low Sugar,0.041,Snack Foods,120.85,OUT001,1987,High,Tier 2,Supermarket Type1
+14.3,No Sugar,0.023,Household,126.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.22,No Sugar,0.292,Household,195.82,OUT001,1987,High,Tier 2,Supermarket Type1
+12.07,Regular,0.228,Canned,143.16,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.78,Regular,0.058,Frozen Foods,148.44,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.46,No Sugar,0.041,Health and Hygiene,121.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.48,Low Sugar,0.097,Snack Foods,122.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.06,Regular,0.054,Snack Foods,155.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.21,No Sugar,0.035,Health and Hygiene,120.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.3,Low Sugar,0.029,Fruits and Vegetables,130.27,OUT004,2009,Medium,Tier 2,Supermarket Type2
+6.8,No Sugar,0.191,Health and Hygiene,85.64,OUT002,1998,Small,Tier 3,Food Mart
+14.18,Low Sugar,0.073,Meat,158.5,OUT001,1987,High,Tier 2,Supermarket Type1
+12.97,Low Sugar,0.129,Frozen Foods,133.31,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.62,Low Sugar,0.021,Fruits and Vegetables,168.33,OUT001,1987,High,Tier 2,Supermarket Type1
+11.66,Low Sugar,0.013,Baking Goods,162.76,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.91,Low Sugar,0.018,Frozen Foods,131.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.74,Low Sugar,0.077,Baking Goods,165.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.6,Low Sugar,0.116,Snack Foods,165.19,OUT001,1987,High,Tier 2,Supermarket Type1
+10.33,Regular,0.032,Snack Foods,159.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.03,Low Sugar,0.043,Baking Goods,166.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.59,Low Sugar,0.021,Snack Foods,192.9,OUT001,1987,High,Tier 2,Supermarket Type1
+12.68,No Sugar,0.117,Health and Hygiene,144.61,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.03,Regular,0.026,Frozen Foods,129.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.84,Low Sugar,0.089,Baking Goods,135.04,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.43,No Sugar,0.021,Household,147.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.68,Low Sugar,0.022,Canned,169.62,OUT001,1987,High,Tier 2,Supermarket Type1
+10.18,Low Sugar,0.103,Seafood,135.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.14,Low Sugar,0.016,Snack Foods,136.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.24,Low Sugar,0.014,Fruits and Vegetables,154.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.66,Low Sugar,0.108,Fruits and Vegetables,177.44,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.77,Regular,0.006,Canned,158.1,OUT003,1999,Medium,Tier 1,Departmental Store
+11.29,Regular,0.084,Baking Goods,96.76,OUT002,1998,Small,Tier 3,Food Mart
+15.12,Regular,0.047,Soft Drinks,208.25,OUT003,1999,Medium,Tier 1,Departmental Store
+11.32,Low Sugar,0.014,Meat,93.11,OUT002,1998,Small,Tier 3,Food Mart
+11.73,Regular,0.109,Dairy,152.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.64,Low Sugar,0.139,Baking Goods,126.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.01,Low Sugar,0.09,Baking Goods,145.57,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.58,No Sugar,0.044,Others,178.61,OUT001,1987,High,Tier 2,Supermarket Type1
+12.69,No Sugar,0.172,Others,135.49,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,Regular,0.027,Fruits and Vegetables,131.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.46,Low Sugar,0.075,Soft Drinks,135.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.96,Low Sugar,0.023,Breads,152.68,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.39,Low Sugar,0.065,Fruits and Vegetables,178.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.97,Low Sugar,0.047,Frozen Foods,142.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.45,Low Sugar,0.029,Fruits and Vegetables,146.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.17,No Sugar,0.031,Others,217.45,OUT002,1998,Small,Tier 3,Food Mart
+12.76,No Sugar,0.157,Health and Hygiene,146.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.7,Low Sugar,0.027,Baking Goods,195.8,OUT003,1999,Medium,Tier 1,Departmental Store
+9.84,Low Sugar,0.111,Frozen Foods,106.15,OUT002,1998,Small,Tier 3,Food Mart
+13.22,reg,0.031,Canned,150.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.3,Low Sugar,0.126,Meat,209.54,OUT003,1999,Medium,Tier 1,Departmental Store
+13.2,Low Sugar,0.119,Meat,129.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.74,No Sugar,0.097,Health and Hygiene,95.46,OUT002,1998,Small,Tier 3,Food Mart
+9.29,No Sugar,0.021,Health and Hygiene,67.99,OUT002,1998,Small,Tier 3,Food Mart
+15.29,Low Sugar,0.082,Dairy,189.49,OUT001,1987,High,Tier 2,Supermarket Type1
+13.75,Low Sugar,0.054,Fruits and Vegetables,148.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.23,Low Sugar,0.054,Fruits and Vegetables,152.83,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.22,No Sugar,0.09,Household,142.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.54,Low Sugar,0.09,Hard Drinks,203.53,OUT002,1998,Small,Tier 3,Food Mart
+11.05,Low Sugar,0.112,Soft Drinks,120.27,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.28,No Sugar,0.012,Household,206.85,OUT001,1987,High,Tier 2,Supermarket Type1
+13.68,Low Sugar,0.063,Fruits and Vegetables,114.36,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.38,Low Sugar,0.119,Canned,131.19,OUT003,1999,Medium,Tier 1,Departmental Store
+12.68,Low Sugar,0.043,Snack Foods,148.86,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.92,No Sugar,0.015,Health and Hygiene,220.66,OUT003,1999,Medium,Tier 1,Departmental Store
+15.91,Regular,0.09,Frozen Foods,163.64,OUT001,1987,High,Tier 2,Supermarket Type1
+14.95,No Sugar,0.048,Others,148.96,OUT001,1987,High,Tier 2,Supermarket Type1
+14.57,No Sugar,0.117,Household,174.42,OUT003,1999,Medium,Tier 1,Departmental Store
+12.23,Regular,0.026,Snack Foods,119.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.7,Regular,0.028,Fruits and Vegetables,111.26,OUT002,1998,Small,Tier 3,Food Mart
+11.58,Low Sugar,0.019,Soft Drinks,103.05,OUT001,1987,High,Tier 2,Supermarket Type1
+8.95,Low Sugar,0.056,Snack Foods,128.82,OUT002,1998,Small,Tier 3,Food Mart
+12.86,Low Sugar,0.16,Snack Foods,193.84,OUT003,1999,Medium,Tier 1,Departmental Store
+11.36,Low Sugar,0.087,Soft Drinks,160.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.47,No Sugar,0.021,Household,126.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.35,reg,0.14,Snack Foods,179.06,OUT003,1999,Medium,Tier 1,Departmental Store
+10.45,Low Sugar,0.061,Breads,120.13,OUT001,1987,High,Tier 2,Supermarket Type1
+7.9,Low Sugar,0.042,Fruits and Vegetables,94.85,OUT002,1998,Small,Tier 3,Food Mart
+9.68,Low Sugar,0.018,Hard Drinks,153.33,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.34,Low Sugar,0.07,Meat,105.65,OUT001,1987,High,Tier 2,Supermarket Type1
+14.69,Low Sugar,0.076,Dairy,171.16,OUT003,1999,Medium,Tier 1,Departmental Store
+15.27,Low Sugar,0.108,Frozen Foods,159.79,OUT003,1999,Medium,Tier 1,Departmental Store
+14.3,Regular,0.085,Hard Drinks,120.73,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.93,Regular,0.107,Snack Foods,131.5,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.48,Low Sugar,0.191,Snack Foods,118.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.93,Low Sugar,0.026,Fruits and Vegetables,144.85,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.6,Low Sugar,0.028,Fruits and Vegetables,190.11,OUT001,1987,High,Tier 2,Supermarket Type1
+11.25,Low Sugar,0.033,Fruits and Vegetables,140.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.66,No Sugar,0.177,Household,86.2,OUT002,1998,Small,Tier 3,Food Mart
+13.14,Low Sugar,0.131,Canned,170.49,OUT001,1987,High,Tier 2,Supermarket Type1
+15.63,Regular,0.036,Snack Foods,156.5,OUT003,1999,Medium,Tier 1,Departmental Store
+12.65,Low Sugar,0.121,Frozen Foods,149.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.51,Low Sugar,0.038,Fruits and Vegetables,143.04,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.85,Low Sugar,0.07,Frozen Foods,169.28,OUT003,1999,Medium,Tier 1,Departmental Store
+10.57,Regular,0.097,Seafood,169.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.42,Low Sugar,0.205,Dairy,166.32,OUT003,1999,Medium,Tier 1,Departmental Store
+13.58,Regular,0.004,Canned,182.35,OUT003,1999,Medium,Tier 1,Departmental Store
+15.24,Low Sugar,0.099,Canned,188.53,OUT001,1987,High,Tier 2,Supermarket Type1
+15.62,Low Sugar,0.038,Starchy Foods,125.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.56,Regular,0.015,Fruits and Vegetables,147.78,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.29,reg,0.184,Frozen Foods,217.94,OUT003,1999,Medium,Tier 1,Departmental Store
+14.19,No Sugar,0.088,Health and Hygiene,129.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.34,Low Sugar,0.057,Snack Foods,172.37,OUT001,1987,High,Tier 2,Supermarket Type1
+9.88,Low Sugar,0.184,Canned,113.71,OUT002,1998,Small,Tier 3,Food Mart
+10.85,Low Sugar,0.036,Fruits and Vegetables,125.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.81,Low Sugar,0.049,Snack Foods,91.15,OUT002,1998,Small,Tier 3,Food Mart
+14.58,Low Sugar,0.128,Fruits and Vegetables,149.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.42,No Sugar,0.091,Health and Hygiene,155.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.77,Low Sugar,0.036,Baking Goods,103.87,OUT002,1998,Small,Tier 3,Food Mart
+12.64,Low Sugar,0.145,Baking Goods,167.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.89,Regular,0.037,Fruits and Vegetables,124.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.43,Low Sugar,0.016,Soft Drinks,122.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.39,Regular,0.072,Baking Goods,125.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.49,No Sugar,0.068,Others,176.25,OUT003,1999,Medium,Tier 1,Departmental Store
+12.26,reg,0.085,Fruits and Vegetables,138.07,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.69,reg,0.024,Canned,148.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.36,Low Sugar,0.044,Dairy,132.59,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.83,No Sugar,0.096,Others,182.95,OUT001,1987,High,Tier 2,Supermarket Type1
+8.59,Low Sugar,0.096,Snack Foods,92.6,OUT002,1998,Small,Tier 3,Food Mart
+12.7,Regular,0.021,Snack Foods,133.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.84,Low Sugar,0.174,Meat,123.81,OUT002,1998,Small,Tier 3,Food Mart
+12.08,No Sugar,0.118,Household,162.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.68,No Sugar,0.036,Others,126.2,OUT002,1998,Small,Tier 3,Food Mart
+12.39,Low Sugar,0.014,Soft Drinks,120.79,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.31,Low Sugar,0.031,Soft Drinks,141.01,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.8,reg,0.021,Meat,200.97,OUT003,1999,Medium,Tier 1,Departmental Store
+13.54,Low Sugar,0.052,Snack Foods,117.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.12,No Sugar,0.038,Household,148.43,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.94,Low Sugar,0.061,Frozen Foods,128.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+16.41,Low Sugar,0.04,Baking Goods,173.77,OUT003,1999,Medium,Tier 1,Departmental Store
+10.1,Low Sugar,0.006,Fruits and Vegetables,117.76,OUT002,1998,Small,Tier 3,Food Mart
+12.84,Low Sugar,0.109,Meat,175.87,OUT001,1987,High,Tier 2,Supermarket Type1
+13.43,Low Sugar,0.14,Breakfast,141.86,OUT002,1998,Small,Tier 3,Food Mart
+16.69,Low Sugar,0.065,Breads,179.87,OUT003,1999,Medium,Tier 1,Departmental Store
+9.71,Regular,0.051,Frozen Foods,202.69,OUT003,1999,Medium,Tier 1,Departmental Store
+10.72,Low Sugar,0.045,Dairy,130.79,OUT002,1998,Small,Tier 3,Food Mart
+14.79,Low Sugar,0.067,Soft Drinks,171.69,OUT003,1999,Medium,Tier 1,Departmental Store
+14.5,Regular,0.033,Starchy Foods,177.73,OUT003,1999,Medium,Tier 1,Departmental Store
+9.75,Low Sugar,0.116,Dairy,117.8,OUT002,1998,Small,Tier 3,Food Mart
+7.85,No Sugar,0.122,Household,113.51,OUT002,1998,Small,Tier 3,Food Mart
+14.13,Low Sugar,0.118,Fruits and Vegetables,223.61,OUT003,1999,Medium,Tier 1,Departmental Store
+14.21,Low Sugar,0.142,Fruits and Vegetables,152.13,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.16,Low Sugar,0.142,Frozen Foods,117.08,OUT001,1987,High,Tier 2,Supermarket Type1
+14.45,Low Sugar,0.076,Snack Foods,152.87,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.51,Regular,0.068,Frozen Foods,116.12,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.01,Regular,0.147,Fruits and Vegetables,105.73,OUT001,1987,High,Tier 2,Supermarket Type1
+14.64,Low Sugar,0.071,Frozen Foods,178.84,OUT001,1987,High,Tier 2,Supermarket Type1
+13.26,Low Sugar,0.093,Snack Foods,95.67,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.25,No Sugar,0.104,Household,107.7,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.04,Low Sugar,0.038,Breakfast,159.94,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.08,Regular,0.057,Dairy,180.83,OUT003,1999,Medium,Tier 1,Departmental Store
+9.48,Low Sugar,0.063,Frozen Foods,141.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.44,Low Sugar,0.024,Canned,105.54,OUT002,1998,Small,Tier 3,Food Mart
+7.78,Low Sugar,0.033,Canned,84.71,OUT002,1998,Small,Tier 3,Food Mart
+12.66,Regular,0.115,Snack Foods,132.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.05,Low Sugar,0.235,Fruits and Vegetables,105.32,OUT001,1987,High,Tier 2,Supermarket Type1
+13.05,Low Sugar,0.076,Meat,149.28,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.28,Low Sugar,0.031,Snack Foods,172.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.05,Low Sugar,0.168,Soft Drinks,135.45,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.04,Low Sugar,0.051,Snack Foods,164.05,OUT001,1987,High,Tier 2,Supermarket Type1
+16.46,No Sugar,0.073,Health and Hygiene,126.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.67,Regular,0.033,Frozen Foods,124.51,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.61,Regular,0.042,Snack Foods,132.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.7,Low Sugar,0.113,Canned,126.23,OUT001,1987,High,Tier 2,Supermarket Type1
+11.56,Low Sugar,0.024,Fruits and Vegetables,93.65,OUT002,1998,Small,Tier 3,Food Mart
+13.85,Low Sugar,0.047,Dairy,169.13,OUT001,1987,High,Tier 2,Supermarket Type1
+11.61,Low Sugar,0.033,Baking Goods,153.19,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.27,No Sugar,0.075,Health and Hygiene,156.11,OUT004,2009,Medium,Tier 2,Supermarket Type2
+7.76,Regular,0.191,Canned,147.19,OUT001,1987,High,Tier 2,Supermarket Type1
+12.67,No Sugar,0.054,Health and Hygiene,158.53,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.85,Low Sugar,0.11,Fruits and Vegetables,107.21,OUT002,1998,Small,Tier 3,Food Mart
+13.77,Low Sugar,0.015,Fruits and Vegetables,155.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.71,No Sugar,0.01,Household,141.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.87,Regular,0.049,Canned,141.7,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.14,Low Sugar,0.035,Meat,111.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.51,Low Sugar,0.123,Dairy,140.42,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.15,No Sugar,0.126,Health and Hygiene,155.8,OUT004,2009,Medium,Tier 2,Supermarket Type2
+18.25,Low Sugar,0.041,Breads,161.68,OUT003,1999,Medium,Tier 1,Departmental Store
+11.43,Low Sugar,0.137,Snack Foods,124.91,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.06,No Sugar,0.023,Household,142.99,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.27,Regular,0.038,Baking Goods,168.12,OUT003,1999,Medium,Tier 1,Departmental Store
+11.17,Low Sugar,0.035,Meat,107.26,OUT001,1987,High,Tier 2,Supermarket Type1
+12.97,Low Sugar,0.053,Meat,108.52,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.88,Regular,0.026,Baking Goods,89.6,OUT001,1987,High,Tier 2,Supermarket Type1
+14.2,Low Sugar,0.049,Soft Drinks,149.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.57,No Sugar,0.049,Household,142.88,OUT004,2009,Medium,Tier 2,Supermarket Type2
+5.71,Low Sugar,0.031,Dairy,120.96,OUT002,1998,Small,Tier 3,Food Mart
+15.51,Low Sugar,0.035,Canned,163.51,OUT003,1999,Medium,Tier 1,Departmental Store
+9.74,Low Sugar,0.036,Baking Goods,89.74,OUT002,1998,Small,Tier 3,Food Mart
+14.82,Low Sugar,0.054,Fruits and Vegetables,152.24,OUT001,1987,High,Tier 2,Supermarket Type1
+12.72,Low Sugar,0.053,Baking Goods,147.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.77,Low Sugar,0.104,Fruits and Vegetables,114.96,OUT001,1987,High,Tier 2,Supermarket Type1
+11.25,No Sugar,0.016,Health and Hygiene,148.84,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.54,Low Sugar,0.027,Dairy,186.52,OUT001,1987,High,Tier 2,Supermarket Type1
+15.11,Low Sugar,0.09,Fruits and Vegetables,158.54,OUT003,1999,Medium,Tier 1,Departmental Store
+10.89,Regular,0.082,Baking Goods,147.95,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.28,Low Sugar,0.089,Snack Foods,177.37,OUT003,1999,Medium,Tier 1,Departmental Store
+12.98,Regular,0.228,Fruits and Vegetables,171.48,OUT001,1987,High,Tier 2,Supermarket Type1
+12.84,Low Sugar,0.093,Snack Foods,128.06,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.55,Regular,0.137,Meat,80.61,OUT002,1998,Small,Tier 3,Food Mart
+11.13,Low Sugar,0.053,Soft Drinks,124.54,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.34,Low Sugar,0.093,Meat,124.78,OUT003,1999,Medium,Tier 1,Departmental Store
+12.8,Regular,0.03,Baking Goods,156.3,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.07,Low Sugar,0.086,Soft Drinks,88.12,OUT002,1998,Small,Tier 3,Food Mart
+11.83,Low Sugar,0.05,Canned,141.05,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.79,Regular,0.091,Baking Goods,147.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+17.41,Regular,0.085,Snack Foods,179.33,OUT003,1999,Medium,Tier 1,Departmental Store
+8.61,reg,0.013,Frozen Foods,82.74,OUT002,1998,Small,Tier 3,Food Mart
+12.51,Low Sugar,0.049,Snack Foods,158.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.78,Low Sugar,0.016,Breads,95.76,OUT002,1998,Small,Tier 3,Food Mart
+13.63,Low Sugar,0.012,Fruits and Vegetables,163.98,OUT001,1987,High,Tier 2,Supermarket Type1
+11.45,Regular,0.118,Fruits and Vegetables,160.96,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.73,Low Sugar,0.161,Soft Drinks,122.44,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.95,Low Sugar,0.069,Fruits and Vegetables,156.41,OUT003,1999,Medium,Tier 1,Departmental Store
+14.41,No Sugar,0.054,Health and Hygiene,168.21,OUT003,1999,Medium,Tier 1,Departmental Store
+13.68,Low Sugar,0.024,Snack Foods,138.77,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.27,Low Sugar,0.035,Canned,137.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+9.92,No Sugar,0.035,Household,164.32,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.86,Low Sugar,0.174,Fruits and Vegetables,160.58,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.51,Regular,0.098,Fruits and Vegetables,160.26,OUT004,2009,Medium,Tier 2,Supermarket Type2
+8.5,Regular,0.061,Fruits and Vegetables,176.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.88,Low Sugar,0.026,Fruits and Vegetables,120.82,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.14,Low Sugar,0.06,Frozen Foods,146.62,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.42,Low Sugar,0.034,Meat,156.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.87,No Sugar,0.103,Health and Hygiene,217.23,OUT003,1999,Medium,Tier 1,Departmental Store
+10.22,Regular,0.08,Baking Goods,135.08,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.14,No Sugar,0.018,Household,140.66,OUT004,2009,Medium,Tier 2,Supermarket Type2
+6.16,Low Sugar,0.047,Fruits and Vegetables,96.51,OUT001,1987,High,Tier 2,Supermarket Type1
+15.04,Low Sugar,0.04,Frozen Foods,131.2,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.27,Regular,0.132,Dairy,120.71,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.3,Regular,0.065,Breads,189.18,OUT001,1987,High,Tier 2,Supermarket Type1
+14.08,No Sugar,0.034,Health and Hygiene,154.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.48,Low Sugar,0.07,Snack Foods,90.06,OUT002,1998,Small,Tier 3,Food Mart
+13.43,Low Sugar,0.01,Fruits and Vegetables,134.38,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.12,No Sugar,0.041,Health and Hygiene,156.9,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.38,Low Sugar,0.089,Baking Goods,134.69,OUT002,1998,Small,Tier 3,Food Mart
+14.47,Regular,0.01,Fruits and Vegetables,145.65,OUT004,2009,Medium,Tier 2,Supermarket Type2
+10.56,Regular,0.012,Baking Goods,131.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.52,Regular,0.042,Snack Foods,56.33,OUT002,1998,Small,Tier 3,Food Mart
+11.5,Low Sugar,0.021,Baking Goods,131.1,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.03,No Sugar,0.017,Health and Hygiene,142.37,OUT004,2009,Medium,Tier 2,Supermarket Type2
+13.17,Low Sugar,0.031,Canned,168.88,OUT001,1987,High,Tier 2,Supermarket Type1
+14.09,Low Sugar,0.073,Meat,159.22,OUT001,1987,High,Tier 2,Supermarket Type1
+13.44,No Sugar,0.076,Household,137.65,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.53,Regular,0.2,Frozen Foods,154.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.08,Low Sugar,0.185,Dairy,110.34,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.2,Regular,0.045,Snack Foods,134.63,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.48,No Sugar,0.01,Health and Hygiene,161.03,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.45,Low Sugar,0.057,Meat,114.21,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.46,Low Sugar,0.105,Fruits and Vegetables,105.02,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.0,No Sugar,0.055,Health and Hygiene,83.7,OUT002,1998,Small,Tier 3,Food Mart
+13.95,Low Sugar,0.027,Dairy,179.69,OUT003,1999,Medium,Tier 1,Departmental Store
+15.45,Low Sugar,0.2,Canned,206.62,OUT003,1999,Medium,Tier 1,Departmental Store
+8.55,Low Sugar,0.092,Snack Foods,110.85,OUT002,1998,Small,Tier 3,Food Mart
+11.56,Low Sugar,0.114,Fruits and Vegetables,137.97,OUT004,2009,Medium,Tier 2,Supermarket Type2
+12.92,Low Sugar,0.092,Canned,165.69,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.1,Low Sugar,0.056,Starchy Foods,161.7,OUT001,1987,High,Tier 2,Supermarket Type1
+12.99,Low Sugar,0.038,Meat,155.48,OUT004,2009,Medium,Tier 2,Supermarket Type2
+14.67,Low Sugar,0.055,Meat,132.25,OUT004,2009,Medium,Tier 2,Supermarket Type2
+11.79,Low Sugar,0.021,Snack Foods,126.98,OUT004,2009,Medium,Tier 2,Supermarket Type2
+15.54,Regular,0.068,Fruits and Vegetables,174.46,OUT001,1987,High,Tier 2,Supermarket Type1
